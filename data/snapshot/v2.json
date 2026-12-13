@@ -1972,6 +1972,39 @@
       "durationMs": 2345
     },
     {
+      "id": "58331757-c0ac-4505-99d4-e4ae41721fa5",
+      "sourceSlug": "caict-database",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "failed",
+      "parseStatus": "failed",
+      "schemaStatus": "unknown",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 412,
+      "finalUrl": null,
+      "contentType": null,
+      "responseBytes": 0,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "permanent_http",
+      "errorCode": "HTTP_412",
+      "errorSummary": "HTTP 412 for https://www.caict.ac.cn/kxyj/qwfb/bps/",
+      "repairAction": "replace_or_correct_endpoint",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:54.328Z",
+      "finishedAt": "2026-12-13T09:44:59.277Z",
+      "durationMs": 4949
+    },
+    {
       "id": "f0618ff4-e3b1-4c41-aee8-e043b69810f4",
       "sourceSlug": "ccf-dasfaa",
       "status": "skipped",
@@ -3127,6 +3160,39 @@
       "durationMs": 1290
     },
     {
+      "id": "9435c869-efcc-4a32-888e-2e2ee671db46",
+      "sourceSlug": "ccf-database",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ccf.org.cn/",
+      "contentType": "text/html",
+      "responseBytes": 188025,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:45:00.688Z",
+      "finishedAt": "2026-12-13T09:45:02.537Z",
+      "durationMs": 1849
+    },
+    {
       "id": "5a1a7d77-d34f-412e-8430-e12c014e9014",
       "sourceSlug": "dameng-docs",
       "status": "skipped",
@@ -4084,6 +4150,39 @@
       "durationMs": 2794
     },
     {
+      "id": "6369577f-c82a-4af0-b7ff-56e90d9c7b80",
+      "sourceSlug": "dameng-docs",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://eco.dameng.com/document/dm/zh-cn/start/index.html",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 67593,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:57.223Z",
+      "finishedAt": "2026-12-13T09:45:00.338Z",
+      "durationMs": 3115
+    },
+    {
       "id": "89ff2bda-25b8-4376-9d6c-d706288667c3",
       "sourceSlug": "dameng-official",
       "status": "failed",
@@ -5039,6 +5138,39 @@
       "startedAt": "2026-12-06T03:26:34.423Z",
       "finishedAt": "2026-12-06T03:26:35.994Z",
       "durationMs": 1571
+    },
+    {
+      "id": "1b22dda5-608c-4482-b3a2-7a4ebb1f8878",
+      "sourceSlug": "dameng-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "failed",
+      "parseStatus": "failed",
+      "schemaStatus": "unknown",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "contentType": null,
+      "responseBytes": 0,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "permanent_http",
+      "errorCode": "HTTP_403",
+      "errorSummary": "HTTP 403 for https://www.dameng.com/list_103.html",
+      "repairAction": "replace_or_correct_endpoint",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:58.492Z",
+      "finishedAt": "2026-12-13T09:45:00.688Z",
+      "durationMs": 2196
     },
     {
       "id": "67dad1c8-d30c-4dda-b671-24dd158243ae",
@@ -6590,6 +6722,39 @@
       "startedAt": "2026-12-06T03:26:35.994Z",
       "finishedAt": "2026-12-06T03:26:36.836Z",
       "durationMs": 842
+    },
+    {
+      "id": "fb2afec2-5dfc-4f2e-8846-9d3e5002cd69",
+      "sourceSlug": "dtcc",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://dtcc.it168.com/",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 44098,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:59.283Z",
+      "finishedAt": "2026-12-13T09:45:00.250Z",
+      "durationMs": 967
     },
     {
       "id": "db5600f2-1d0a-4fd9-b6e0-c896875612ed",
@@ -8341,6 +8506,39 @@
       "durationMs": 1685
     },
     {
+      "id": "66f7e29a-1f41-4cc3-a8b5-84d09f1d0cd5",
+      "sourceSlug": "gitlink-database",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gitlink.org.cn/",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 4001,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:45:00.250Z",
+      "finishedAt": "2026-12-13T09:45:01.899Z",
+      "durationMs": 1649
+    },
+    {
       "id": "ce611203-f92b-48ae-acfc-03721766ef9c",
       "sourceSlug": "goldendb-news",
       "status": "skipped",
@@ -9562,6 +9760,39 @@
       "durationMs": 1
     },
     {
+      "id": "e77f60a7-9ad7-4c72-a730-9790e5303acb",
+      "sourceSlug": "greptimedb-wechat",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "not_checked",
+      "fetchStatus": "policy_skipped",
+      "parseStatus": "not_applicable",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "restricted",
+      "httpStatus": null,
+      "finalUrl": null,
+      "contentType": null,
+      "responseBytes": 0,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "policy",
+      "errorCode": "RESTRICTED_SOURCE",
+      "errorSummary": "Source requires a platform-approved API or explicit manual workflow.",
+      "repairAction": "configure_approved_access",
+      "proxyHint": "not_applicable",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_restricted",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:52.707Z",
+      "finishedAt": "2026-12-13T09:44:52.707Z",
+      "durationMs": 1
+    },
+    {
       "id": "5ca4e90f-0ff5-49c0-b91d-637924b3c0a6",
       "sourceSlug": "infoq-cn-database",
       "status": "skipped",
@@ -10517,6 +10748,39 @@
       "startedAt": "2026-12-06T03:26:36.814Z",
       "finishedAt": "2026-12-06T03:26:38.755Z",
       "durationMs": 1941
+    },
+    {
+      "id": "6f033204-22e8-4418-af1e-3ccd15ed2d53",
+      "sourceSlug": "infoq-cn-database",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://www.infoq.cn/topic/database",
+      "contentType": "text/html;charset=utf-8",
+      "responseBytes": 256531,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:45:00.338Z",
+      "finishedAt": "2026-12-13T09:45:02.533Z",
+      "durationMs": 2195
     },
     {
       "id": "83f86cc8-c5fc-448a-a47f-9f61152febd4",
@@ -11476,6 +11740,39 @@
       "durationMs": 1475
     },
     {
+      "id": "57ec9369-826b-4a51-a20b-68f6410b0942",
+      "sourceSlug": "kingbase-docs",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://help.kingbase.com.cn/",
+      "contentType": "text/html",
+      "responseBytes": 2041,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:54.974Z",
+      "finishedAt": "2026-12-13T09:44:57.185Z",
+      "durationMs": 2211
+    },
+    {
       "id": "00f70f4d-566f-4a27-800e-20c4ddc8b993",
       "sourceSlug": "kingbase-official",
       "status": "failed",
@@ -12431,6 +12728,39 @@
       "startedAt": "2026-12-06T03:26:31.962Z",
       "finishedAt": "2026-12-06T03:26:34.423Z",
       "durationMs": 2461
+    },
+    {
+      "id": "836efa07-92ed-4b2c-81fc-8067fd2c4e85",
+      "sourceSlug": "kingbase-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "failed",
+      "parseStatus": "failed",
+      "schemaStatus": "unknown",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 404,
+      "finalUrl": null,
+      "contentType": null,
+      "responseBytes": 0,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "permanent_http",
+      "errorCode": "HTTP_404",
+      "errorSummary": "HTTP 404 for https://www.kingbase.com.cn/news",
+      "repairAction": "replace_or_correct_endpoint",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:54.393Z",
+      "finishedAt": "2026-12-13T09:44:57.223Z",
+      "durationMs": 2830
     },
     {
       "id": "1ecc3b0f-c6c0-4634-9a67-7f66c809a38e",
@@ -13786,6 +14116,39 @@
       "durationMs": 2572
     },
     {
+      "id": "a73fe643-33ce-4e6f-a6e5-aca29a00f653",
+      "sourceSlug": "miit-policy",
+      "status": "degraded",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "empty",
+      "schemaStatus": "empty",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://www.miit.gov.cn/zwgk/zcwj",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 2116,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "content",
+      "errorCode": "EMPTY_RESULT",
+      "errorSummary": "Adapter returned no normalized items.",
+      "repairAction": "inspect_endpoint_or_parser",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:55.641Z",
+      "finishedAt": "2026-12-13T09:44:59.283Z",
+      "durationMs": 3642
+    },
+    {
       "id": "8e885b5d-c399-4f23-bc8a-9f72c293b6db",
       "sourceSlug": "milvus-official",
       "status": "failed",
@@ -15139,6 +15502,39 @@
       "durationMs": 982
     },
     {
+      "id": "4b90ccbc-f446-453d-bbb1-9637dd6f9596",
+      "sourceSlug": "modb",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://www.modb.pro/",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 38000,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:45:00.970Z",
+      "finishedAt": "2026-12-13T09:45:02.236Z",
+      "durationMs": 1266
+    },
+    {
       "id": "4637708b-f233-4f3e-a1e5-39043cbf1dc1",
       "sourceSlug": "nda-policy",
       "status": "failed",
@@ -16094,6 +16490,39 @@
       "startedAt": "2026-12-06T03:26:32.992Z",
       "finishedAt": "2026-12-06T03:26:33.976Z",
       "durationMs": 984
+    },
+    {
+      "id": "71beef95-99c9-4b02-b2ef-10c7883cb955",
+      "sourceSlug": "nda-policy",
+      "status": "degraded",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "empty",
+      "schemaStatus": "empty",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0110/20250106095112713400492_pc.html",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 6618,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "content",
+      "errorCode": "EMPTY_RESULT",
+      "errorSummary": "Adapter returned no normalized items.",
+      "repairAction": "inspect_endpoint_or_parser",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:55.175Z",
+      "finishedAt": "2026-12-13T09:44:55.641Z",
+      "durationMs": 466
     },
     {
       "id": "b6b21d1c-0ca7-4991-9b37-d61564cca2e1",
@@ -17449,6 +17878,39 @@
       "durationMs": 2806
     },
     {
+      "id": "91a72ba4-6d56-4764-b713-6cd8c411e47d",
+      "sourceSlug": "oceanbase-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "invalid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://www.oceanbase.com/blog",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 990973,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "INVALID_ITEMS",
+      "errorSummary": "18/18 extracted items failed URL, title, or date validation.",
+      "repairAction": "repair_item_normalization",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:52.712Z",
+      "finishedAt": "2026-12-13T09:44:54.974Z",
+      "durationMs": 2262
+    },
+    {
       "id": "00ef4096-e232-4193-8b72-09b46e5da58c",
       "sourceSlug": "oceanbase-releases",
       "status": "healthy",
@@ -18404,6 +18866,39 @@
       "startedAt": "2026-12-06T03:26:30.181Z",
       "finishedAt": "2026-12-06T03:26:30.473Z",
       "durationMs": 293
+    },
+    {
+      "id": "8ca44eba-f912-4f8a-b0d0-ab7d6f89735e",
+      "sourceSlug": "oceanbase-releases",
+      "status": "healthy",
+      "adapter": "github-releases",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "valid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/oceanbase/oceanbase/releases.atom",
+      "contentType": "application/atom+xml; charset=utf-8",
+      "responseBytes": 283190,
+      "itemCount": 10,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 76,
+      "latestItemAt": "2026-10-30T13:43:51.000Z",
+      "freshnessHours": 1052,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "observe_in_shadow",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep",
+      "recommendedLifecycle": "active",
+      "startedAt": "2026-12-13T09:44:52.708Z",
+      "finishedAt": "2026-12-13T09:44:53.140Z",
+      "durationMs": 432
     },
     {
       "id": "00d827d0-ea80-4ef6-b9af-cacaa2728bc7",
@@ -19759,6 +20254,39 @@
       "durationMs": 1461
     },
     {
+      "id": "95137baf-9460-4b35-994e-91d620ac758b",
+      "sourceSlug": "polardb-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "invalid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://help.aliyun.com/zh/polardb/polardb-for-xscale/release-notes-11",
+      "contentType": "text/html;charset=UTF-8",
+      "responseBytes": 78181,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "INVALID_ITEMS",
+      "errorSummary": "5/5 extracted items failed URL, title, or date validation.",
+      "repairAction": "repair_item_normalization",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:59.277Z",
+      "finishedAt": "2026-12-13T09:45:00.970Z",
+      "durationMs": 1693
+    },
+    {
       "id": "c48e02af-567c-43eb-bca0-b7e21d66110e",
       "sourceSlug": "polardb-x-releases",
       "status": "healthy",
@@ -20714,6 +21242,39 @@
       "startedAt": "2026-12-06T03:26:30.186Z",
       "finishedAt": "2026-12-06T03:26:30.496Z",
       "durationMs": 310
+    },
+    {
+      "id": "75085111-c8b4-459f-8295-106bd83ec688",
+      "sourceSlug": "polardb-x-releases",
+      "status": "healthy",
+      "adapter": "github-releases",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "valid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/polardb/polardbx-sql/releases.atom",
+      "contentType": "application/atom+xml; charset=utf-8",
+      "responseBytes": 164924,
+      "itemCount": 10,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 78,
+      "latestItemAt": "2026-09-20T05:47:19.000Z",
+      "freshnessHours": 2020,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "observe_in_shadow",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep",
+      "recommendedLifecycle": "active",
+      "startedAt": "2026-12-13T09:44:52.713Z",
+      "finishedAt": "2026-12-13T09:44:53.077Z",
+      "durationMs": 365
     },
     {
       "id": "e0b8f97b-fe60-4d76-837e-cacf0b2ad795",
@@ -22234,6 +22795,39 @@
       "durationMs": 422
     },
     {
+      "id": "93a8679e-3b3e-4e59-a79f-62fc6a5a2a07",
+      "sourceSlug": "starrocks-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "invalid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.starrocks.io/zh/docs/release_notes",
+      "contentType": "text/html",
+      "responseBytes": 30245,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "INVALID_ITEMS",
+      "errorSummary": "21/21 extracted items failed URL, title, or date validation.",
+      "repairAction": "repair_item_normalization",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:53.140Z",
+      "finishedAt": "2026-12-13T09:44:53.506Z",
+      "durationMs": 366
+    },
+    {
       "id": "de9b6fc0-6c1b-43d1-aa9c-8f2e1516a34f",
       "sourceSlug": "starrocks-releases",
       "status": "healthy",
@@ -23189,6 +23783,39 @@
       "startedAt": "2026-12-06T03:26:30.474Z",
       "finishedAt": "2026-12-06T03:26:31.643Z",
       "durationMs": 1169
+    },
+    {
+      "id": "e2289350-561a-4fcb-adbb-e8afe6fa52a1",
+      "sourceSlug": "starrocks-releases",
+      "status": "healthy",
+      "adapter": "github-releases",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "valid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/StarRocks/starrocks/releases.atom",
+      "contentType": "application/atom+xml; charset=utf-8",
+      "responseBytes": 471216,
+      "itemCount": 10,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 73,
+      "latestItemAt": "2026-12-11T02:09:13.000Z",
+      "freshnessHours": 56,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "observe_in_shadow",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep",
+      "recommendedLifecycle": "active",
+      "startedAt": "2026-12-13T09:44:53.078Z",
+      "finishedAt": "2026-12-13T09:44:54.327Z",
+      "durationMs": 1249
     },
     {
       "id": "bee0a3cb-a71a-4cc6-9f32-eceaafe46c74",
@@ -24346,6 +24973,39 @@
       "durationMs": 317
     },
     {
+      "id": "ab2732ba-ca6e-43cd-ac42-b118017dcdce",
+      "sourceSlug": "tdengine-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "invalid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.tdengine.com/release-history",
+      "contentType": "text/html",
+      "responseBytes": 26016,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "INVALID_ITEMS",
+      "errorSummary": "1/1 extracted items failed URL, title, or date validation.",
+      "repairAction": "repair_item_normalization",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:53.899Z",
+      "finishedAt": "2026-12-13T09:44:54.088Z",
+      "durationMs": 189
+    },
+    {
       "id": "700ee0f8-b94b-49ee-9b42-ef8256333811",
       "sourceSlug": "tdengine-releases",
       "status": "healthy",
@@ -25301,6 +25961,39 @@
       "startedAt": "2026-12-06T03:26:30.925Z",
       "finishedAt": "2026-12-06T03:26:31.408Z",
       "durationMs": 483
+    },
+    {
+      "id": "3c1fa644-5413-48b4-9785-f66167cc889c",
+      "sourceSlug": "tdengine-releases",
+      "status": "healthy",
+      "adapter": "github-releases",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "valid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/taosdata/TDengine/releases.atom",
+      "contentType": "application/atom+xml; charset=utf-8",
+      "responseBytes": 398433,
+      "itemCount": 10,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 72,
+      "latestItemAt": "2026-11-30T08:52:25.000Z",
+      "freshnessHours": 313,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "observe_in_shadow",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep",
+      "recommendedLifecycle": "active",
+      "startedAt": "2026-12-13T09:44:53.507Z",
+      "finishedAt": "2026-12-13T09:44:53.899Z",
+      "durationMs": 392
     },
     {
       "id": "bb7aaa36-726c-426f-9c3a-86ac1dcbb357",
@@ -26260,6 +26953,39 @@
       "durationMs": 1407
     },
     {
+      "id": "8550d948-3f79-4514-ae73-59f254d1ec03",
+      "sourceSlug": "tdsql-docs",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "unsupported",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "manual_review",
+      "httpStatus": 200,
+      "finalUrl": "https://cloud.tencent.com/document/product/1376",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 292400,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "configure_stable_adapter",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_manual",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:53.484Z",
+      "finishedAt": "2026-12-13T09:44:55.175Z",
+      "durationMs": 1691
+    },
+    {
       "id": "666ba9bc-0892-48ef-bb55-6d104e40b09f",
       "sourceSlug": "tdsql-official",
       "status": "failed",
@@ -27215,6 +27941,39 @@
       "startedAt": "2026-12-06T03:26:33.977Z",
       "finishedAt": "2026-12-06T03:26:35.352Z",
       "durationMs": 1375
+    },
+    {
+      "id": "65af7a00-bed4-4a5a-ac22-4ce693768041",
+      "sourceSlug": "tdsql-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "invalid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://cloud.tencent.com/document/product/1376/125147",
+      "contentType": "text/html; charset=utf-8",
+      "responseBytes": 964412,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "INVALID_ITEMS",
+      "errorSummary": "10/10 extracted items failed URL, title, or date validation.",
+      "repairAction": "repair_item_normalization",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:57.185Z",
+      "finishedAt": "2026-12-13T09:44:58.492Z",
+      "durationMs": 1307
     },
     {
       "id": "ce706be5-f7ef-496b-a8a5-c2530d3fd32f",
@@ -28174,6 +28933,39 @@
       "durationMs": 739
     },
     {
+      "id": "edddca81-804d-448a-a5f3-9a46510b00c5",
+      "sourceSlug": "tidb-official",
+      "status": "failed",
+      "adapter": "web-scraper",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "failed",
+      "parseStatus": "failed",
+      "schemaStatus": "unknown",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.pingcap.com/tidb/stable/release-notes",
+      "contentType": "text/html",
+      "responseBytes": 77,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "contract",
+      "errorCode": "ADAPTER_ERROR",
+      "errorSummary": "Web scraper: response body too small or empty",
+      "repairAction": "inspect_adapter_contract",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "observe",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:44:52.712Z",
+      "finishedAt": "2026-12-13T09:44:53.483Z",
+      "durationMs": 771
+    },
+    {
       "id": "9ac8e2cf-0530-413c-9ff1-d2be9be9daf1",
       "sourceSlug": "tidb-releases",
       "status": "healthy",
@@ -29129,6 +29921,39 @@
       "startedAt": "2026-12-06T03:26:31.644Z",
       "finishedAt": "2026-12-06T03:26:31.962Z",
       "durationMs": 318
+    },
+    {
+      "id": "18dd9253-64e3-470f-9f5d-87c4033d3f47",
+      "sourceSlug": "tidb-releases",
+      "status": "healthy",
+      "adapter": "github-releases",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "reachable",
+      "fetchStatus": "succeeded",
+      "parseStatus": "succeeded",
+      "schemaStatus": "valid",
+      "policyStatus": "allowed_metadata",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/pingcap/tidb/releases.atom",
+      "contentType": "application/atom+xml; charset=utf-8",
+      "responseBytes": 7707,
+      "itemCount": 10,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 72,
+      "latestItemAt": "2026-12-08T16:11:25.000Z",
+      "freshnessHours": 114,
+      "errorType": null,
+      "errorCode": null,
+      "errorSummary": null,
+      "repairAction": "observe_in_shadow",
+      "proxyHint": "not_required",
+      "proxyUsed": 0,
+      "retentionDecision": "keep",
+      "recommendedLifecycle": "active",
+      "startedAt": "2026-12-13T09:44:54.088Z",
+      "finishedAt": "2026-12-13T09:44:54.392Z",
+      "durationMs": 304
     },
     {
       "id": "a6566d03-41f6-4f4b-aabb-dd327012c314",
@@ -30316,6 +31141,39 @@
       "recommendedLifecycle": "shadow",
       "startedAt": "2026-12-06T03:26:37.847Z",
       "finishedAt": "2026-12-06T03:26:37.847Z",
+      "durationMs": 0
+    },
+    {
+      "id": "cb7c30c0-68d0-4678-84aa-eb38710898c5",
+      "sourceSlug": "zhuang-xiaodan-wechat",
+      "status": "skipped",
+      "adapter": "manual",
+      "adapterVersion": "1.0.0",
+      "accessStatus": "not_checked",
+      "fetchStatus": "policy_skipped",
+      "parseStatus": "not_applicable",
+      "schemaStatus": "not_applicable",
+      "policyStatus": "restricted",
+      "httpStatus": null,
+      "finalUrl": null,
+      "contentType": null,
+      "responseBytes": 0,
+      "itemCount": 0,
+      "duplicateCount": 0,
+      "duplicateRatioBps": 0,
+      "qualityScore": 0,
+      "latestItemAt": null,
+      "freshnessHours": null,
+      "errorType": "policy",
+      "errorCode": "RESTRICTED_SOURCE",
+      "errorSummary": "Source requires a platform-approved API or explicit manual workflow.",
+      "repairAction": "configure_approved_access",
+      "proxyHint": "not_applicable",
+      "proxyUsed": 0,
+      "retentionDecision": "keep_restricted",
+      "recommendedLifecycle": "shadow",
+      "startedAt": "2026-12-13T09:45:01.899Z",
+      "finishedAt": "2026-12-13T09:45:01.899Z",
       "durationMs": 0
     }
   ],
@@ -35534,7 +36392,7 @@
       "updatedAt": "2026-10-11T17:41:23.966Z"
     },
     {
-      "id": "c463af46-4140-4a93-beb7-098f7aece631",
+      "id": "3641d821-220f-4337-b7a0-d373716bc354",
       "sourceSlug": "dameng-official",
       "externalId": "dameng-official-ecosystem-baseline",
       "canonicalUrl": "https://www.dameng.com/",
@@ -35561,11 +36419,11 @@
         ]
       },
       "contentHash": "57b60dba684106ab0cdbe6e98111740d3c73fc082956bad0122cc9a7b94154f3",
-      "createdAt": "2026-12-13T04:27:12.309Z",
-      "updatedAt": "2026-12-13T04:27:12.309Z"
+      "createdAt": "2026-12-13T09:44:50.520Z",
+      "updatedAt": "2026-12-13T09:44:50.520Z"
     },
     {
-      "id": "c4541080-939a-4f2c-b342-5fed25281bab",
+      "id": "0a0e68fd-6d59-4dc6-ac6b-d2202c871281",
       "sourceSlug": "dtcc",
       "externalId": "database-observability-enters-platform-engineering",
       "canonicalUrl": "https://dtcc.it168.com/yichengxiangqing.html",
@@ -35591,8 +36449,8 @@
         ]
       },
       "contentHash": "3268498cc0c604149533fd443751f162760714a6a6f50db271e052a8cdef8395",
-      "createdAt": "2026-12-13T04:27:12.305Z",
-      "updatedAt": "2026-12-13T04:27:12.305Z"
+      "createdAt": "2026-12-13T09:44:50.518Z",
+      "updatedAt": "2026-12-13T09:44:50.518Z"
     },
     {
       "id": "808de9ff-19e5-43e9-a481-1781de2b3e6d",
@@ -35673,7 +36531,7 @@
       "updatedAt": "2026-12-02T10:54:28.154Z"
     },
     {
-      "id": "1f0a8750-7cee-4433-bdba-b10d0e30edf0",
+      "id": "5ec2f200-15a5-4503-b0b5-b70f91bb205e",
       "sourceSlug": "sse-dameng-listing",
       "externalId": "dameng-listing-marks-database-capital-milestone",
       "canonicalUrl": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20240611_10758581.shtml",
@@ -35699,8 +36557,8 @@
         ]
       },
       "contentHash": "098d163080a88428c8bba32e8dd034b21c768dcb7498258719548b7c410cd675",
-      "createdAt": "2026-12-13T04:27:12.299Z",
-      "updatedAt": "2026-12-13T04:27:12.299Z"
+      "createdAt": "2026-12-13T09:44:50.513Z",
+      "updatedAt": "2026-12-13T09:44:50.513Z"
     },
     {
       "id": "2cf71465-9e6f-4984-a060-831b8b6a46b2",
@@ -35833,7 +36691,7 @@
       "updatedAt": "2026-12-08T02:01:05.033Z"
     },
     {
-      "id": "3c442925-8467-4b77-8083-71cc90376b5a",
+      "id": "4a7ce264-07a4-4b2e-831f-2adaa3579435",
       "sourceSlug": "tidb-releases",
       "externalId": "open-source-database-commercialization-separates-roles",
       "canonicalUrl": "https://github.com/pingcap/tidb",
@@ -35859,8 +36717,8 @@
         ]
       },
       "contentHash": "7dda153584fdcddc5896e7d7a128c4bc7a499c62111dddcbe0ea0627712a62e8",
-      "createdAt": "2026-12-13T04:27:12.301Z",
-      "updatedAt": "2026-12-13T04:27:12.301Z"
+      "createdAt": "2026-12-13T09:44:50.515Z",
+      "updatedAt": "2026-12-13T09:44:50.515Z"
     },
     {
       "id": "36d66e90-e6cb-41c0-a068-48a89faf4676",
@@ -35893,7 +36751,7 @@
       "updatedAt": "2026-07-14T02:08:43.592Z"
     },
     {
-      "id": "151aca28-a94f-4521-85a2-17c906ff4399",
+      "id": "e24192ef-03f3-4d54-b0b8-ce35659bb6e6",
       "sourceSlug": "oceanbase-official",
       "externalId": "oceanbase-official-ecosystem-baseline",
       "canonicalUrl": "https://www.oceanbase.com/",
@@ -35920,8 +36778,8 @@
         ]
       },
       "contentHash": "6c35f44628ccc5cef78c38555acd1f15109865b9ab04e5d11fe9e55e290e8729",
-      "createdAt": "2026-12-13T04:27:12.313Z",
-      "updatedAt": "2026-12-13T04:27:12.313Z"
+      "createdAt": "2026-12-13T09:44:50.524Z",
+      "updatedAt": "2026-12-13T09:44:50.524Z"
     },
     {
       "id": "b3df54bb-31c9-46ea-928a-c00b49845d8f",
@@ -36106,7 +36964,7 @@
       "updatedAt": "2026-11-04T19:45:53.910Z"
     },
     {
-      "id": "f864c9b4-8890-46f1-9e06-ad6d3c25c977",
+      "id": "f05ed7b0-a6a0-4338-b19d-2fe6344a9e72",
       "sourceSlug": "gaussdb-official",
       "externalId": "gaussdb-official-ecosystem-baseline",
       "canonicalUrl": "https://www.huaweicloud.com/product/gaussdb.html",
@@ -36133,8 +36991,8 @@
         ]
       },
       "contentHash": "4e326b22e015fb8f5377d624925bd47a5ebe60b64bfadd8d6b2a808192734828",
-      "createdAt": "2026-12-13T04:27:12.315Z",
-      "updatedAt": "2026-12-13T04:27:12.315Z"
+      "createdAt": "2026-12-13T09:44:50.526Z",
+      "updatedAt": "2026-12-13T09:44:50.526Z"
     },
     {
       "id": "1b0c5930-a069-4e54-b448-07f87485b296",
@@ -36293,7 +37151,7 @@
       "updatedAt": "2026-12-08T23:33:38.296Z"
     },
     {
-      "id": "4c80a0a5-def7-4bbd-a9d3-accea95a90f5",
+      "id": "5b37493c-65e3-4836-903f-0de212188e3e",
       "sourceSlug": "miit-policy",
       "externalId": "xinchuang-expands-compatibility-evidence-demand",
       "canonicalUrl": "https://www.miit.gov.cn/zwgk/zcwj",
@@ -36319,8 +37177,8 @@
         ]
       },
       "contentHash": "35b263ba3ab18c584fed5a8cd87fa9a85373a0812cd665b9f19752ab4ffb3a65",
-      "createdAt": "2026-12-13T04:27:12.294Z",
-      "updatedAt": "2026-12-13T04:27:12.294Z"
+      "createdAt": "2026-12-13T09:44:50.510Z",
+      "updatedAt": "2026-12-13T09:44:50.510Z"
     },
     {
       "id": "11bcacd9-0572-4fdb-b959-f325e9f7002a",
@@ -36379,7 +37237,7 @@
       "updatedAt": "2026-12-01T02:05:23.463Z"
     },
     {
-      "id": "fc097c1b-a038-4641-9bdd-ae85ccb1a171",
+      "id": "c1ad462c-93cf-46ff-b112-d12a65771cae",
       "sourceSlug": "polardb-official",
       "externalId": "polardb-official-ecosystem-baseline",
       "canonicalUrl": "https://help.aliyun.com/zh/polardb/polardb-for-xscale/release-notes-11",
@@ -36406,8 +37264,8 @@
         ]
       },
       "contentHash": "f6e126fbfa054f7e2d09b9b333b34691fd14a84e72975a7a82c4314401a029ae",
-      "createdAt": "2026-12-13T04:27:12.302Z",
-      "updatedAt": "2026-12-13T04:27:12.302Z"
+      "createdAt": "2026-12-13T09:44:50.516Z",
+      "updatedAt": "2026-12-13T09:44:50.516Z"
     },
     {
       "id": "0b79b021-714b-4da2-a76d-a5ca9ca74ea4",
@@ -36436,7 +37294,7 @@
       "updatedAt": "2026-11-15T18:51:53.292Z"
     },
     {
-      "id": "45f14cb2-79b7-44d7-9853-ace41f0dcb71",
+      "id": "32e77a43-299f-4f11-a77f-b1059374328e",
       "sourceSlug": "goldendb-official",
       "externalId": "goldendb-official-ecosystem-baseline",
       "canonicalUrl": "https://www.goldendb.com/",
@@ -36463,11 +37321,11 @@
         ]
       },
       "contentHash": "b0ab804c8294ce233d2c8c862eef62565b3d985691fe03ce4f9845925de53f56",
-      "createdAt": "2026-12-13T04:27:12.300Z",
-      "updatedAt": "2026-12-13T04:27:12.300Z"
+      "createdAt": "2026-12-13T09:44:50.514Z",
+      "updatedAt": "2026-12-13T09:44:50.514Z"
     },
     {
-      "id": "db9f29ee-e292-49da-83ec-523556f9bd68",
+      "id": "34c07845-9e0d-48af-8308-9722d0980a03",
       "sourceSlug": "gbase-official",
       "externalId": "gbase-official-ecosystem-baseline",
       "canonicalUrl": "https://www.gbase.cn/",
@@ -36494,8 +37352,8 @@
         ]
       },
       "contentHash": "58356a7bae4da56b7e3ac46295b38a6b284fb06b8f15436930e0a46f40a54c80",
-      "createdAt": "2026-12-13T04:27:12.312Z",
-      "updatedAt": "2026-12-13T04:27:12.312Z"
+      "createdAt": "2026-12-13T09:44:50.523Z",
+      "updatedAt": "2026-12-13T09:44:50.523Z"
     },
     {
       "id": "dcbcff04-5b57-4210-8f8a-120b23a58e86",
@@ -36680,7 +37538,7 @@
       "updatedAt": "2026-12-11T05:53:01.153Z"
     },
     {
-      "id": "eee2bede-e710-41ed-ad70-9728ec8f9f1a",
+      "id": "4ab093d2-9e28-4267-a703-7c4fdf82a966",
       "sourceSlug": "oceanbase-official",
       "externalId": "distributed-sql-enters-mainstream-evaluation",
       "canonicalUrl": "https://www.oceanbase.com/blog",
@@ -36706,8 +37564,8 @@
         ]
       },
       "contentHash": "98fd5ff6584a027371f28eef82b976ed9b2f15980595cc3bcfc55171a46abe9b",
-      "createdAt": "2026-12-13T04:27:12.260Z",
-      "updatedAt": "2026-12-13T04:27:12.260Z"
+      "createdAt": "2026-12-13T09:44:50.481Z",
+      "updatedAt": "2026-12-13T09:44:50.481Z"
     },
     {
       "id": "6234d1a2-75c1-42fc-b14e-8beb8ec6a94e",
@@ -37208,7 +38066,7 @@
       "updatedAt": "2026-11-19T20:38:16.420Z"
     },
     {
-      "id": "22875df7-31e3-4368-b10f-79cadb30db61",
+      "id": "b73ccced-b4b6-4f85-944f-264093dc5c18",
       "sourceSlug": "tdengine-official",
       "externalId": "tdengine-official-ecosystem-baseline",
       "canonicalUrl": "https://docs.tdengine.com/release-history",
@@ -37235,8 +38093,8 @@
         ]
       },
       "contentHash": "5fcc3c6ba286c66383240409e45db233fd00377f0eb0ea178adaef785be73ee5",
-      "createdAt": "2026-12-13T04:27:12.322Z",
-      "updatedAt": "2026-12-13T04:27:12.322Z"
+      "createdAt": "2026-12-13T09:44:50.531Z",
+      "updatedAt": "2026-12-13T09:44:50.531Z"
     },
     {
       "id": "d15e4fe8-19b3-47b5-ac79-4657c387c72a",
@@ -37291,7 +38149,7 @@
       "updatedAt": "2026-10-11T17:41:24.392Z"
     },
     {
-      "id": "c1e70922-9d9f-4460-a832-9d05c71a9660",
+      "id": "fd0f9c3e-1656-4382-99cb-fae892b52027",
       "sourceSlug": "starrocks-official",
       "externalId": "starrocks-official-ecosystem-baseline",
       "canonicalUrl": "https://docs.starrocks.io/zh/docs/release_notes",
@@ -37318,8 +38176,8 @@
         ]
       },
       "contentHash": "b5782bd3ca205fa2830072e9d9930644597d342d1aef52e6edbde5f737d5f400",
-      "createdAt": "2026-12-13T04:27:12.266Z",
-      "updatedAt": "2026-12-13T04:27:12.266Z"
+      "createdAt": "2026-12-13T09:44:50.486Z",
+      "updatedAt": "2026-12-13T09:44:50.486Z"
     },
     {
       "id": "9ddfd737-c1ea-4559-896c-eac2397de628",
@@ -37374,7 +38232,7 @@
       "updatedAt": "2026-12-08T23:33:38.295Z"
     },
     {
-      "id": "dfc20a7b-bf24-4517-89ea-430dd368c48d",
+      "id": "5f82d04a-a4da-42d1-a0e3-f8a9ca223370",
       "sourceSlug": "nebulagraph-official",
       "externalId": "nebulagraph-official-ecosystem-baseline",
       "canonicalUrl": "https://docs.nebula-graph.com.cn/3.8.0/20.appendix/release-notes",
@@ -37401,8 +38259,8 @@
         ]
       },
       "contentHash": "fbdfbc3a4f10de99beed27f4977dedc159a00440a45cbf5900f5ee627bd1337c",
-      "createdAt": "2026-12-13T04:27:12.323Z",
-      "updatedAt": "2026-12-13T04:27:12.323Z"
+      "createdAt": "2026-12-13T09:44:50.532Z",
+      "updatedAt": "2026-12-13T09:44:50.532Z"
     },
     {
       "id": "08f6f839-e1ac-4a1b-83d2-cd4ae09592ca",
@@ -37565,7 +38423,7 @@
       "updatedAt": "2026-10-30T18:00:22.087Z"
     },
     {
-      "id": "d0ed9b8b-816e-4e89-9b2a-9f114add2a6e",
+      "id": "5e0e1c82-34c0-4a95-a72b-f1f89723178e",
       "sourceSlug": "tdsql-official",
       "externalId": "tdsql-official-ecosystem-baseline",
       "canonicalUrl": "https://cloud.tencent.com/document/product/1376/125147",
@@ -37592,8 +38450,8 @@
         ]
       },
       "contentHash": "9c02aeac8abf0f59ab113c809569a3af5134fdfea6d16f7961015eabd01ba67b",
-      "createdAt": "2026-12-13T04:27:12.317Z",
-      "updatedAt": "2026-12-13T04:27:12.317Z"
+      "createdAt": "2026-12-13T09:44:50.527Z",
+      "updatedAt": "2026-12-13T09:44:50.527Z"
     },
     {
       "id": "b755e206-f960-4025-8437-adbd6cf06838",
@@ -37622,7 +38480,7 @@
       "updatedAt": "2026-10-30T18:00:22.088Z"
     },
     {
-      "id": "7b8889db-7208-4ecf-b18c-a9486673eba3",
+      "id": "de13893d-ef17-42b2-afb3-c4ac390545a9",
       "sourceSlug": "opengauss-official",
       "externalId": "opengauss-official-ecosystem-baseline",
       "canonicalUrl": "https://opengauss.org/zh/news",
@@ -37649,8 +38507,8 @@
         ]
       },
       "contentHash": "442534a3e563a5b93544a86b537db12646ab3b359f91fae7dd51c091ec14cbf4",
-      "createdAt": "2026-12-13T04:27:12.315Z",
-      "updatedAt": "2026-12-13T04:27:12.315Z"
+      "createdAt": "2026-12-13T09:44:50.525Z",
+      "updatedAt": "2026-12-13T09:44:50.525Z"
     },
     {
       "id": "9c0c8d1c-5c02-4ff4-be39-13991dea5bc1",
@@ -37679,7 +38537,7 @@
       "updatedAt": "2026-11-17T20:56:01.133Z"
     },
     {
-      "id": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
+      "id": "6e438d73-56eb-4e60-8338-68a5017094b5",
       "sourceSlug": "tidb-official",
       "externalId": "tidb-official-ecosystem-baseline",
       "canonicalUrl": "https://docs.pingcap.com/tidb/stable/release-notes",
@@ -37706,11 +38564,11 @@
         ]
       },
       "contentHash": "bdfcd160d230dcb60194afdb43d0c3660ed585b111df29df49ec6746c8632589",
-      "createdAt": "2026-12-13T04:27:12.261Z",
-      "updatedAt": "2026-12-13T04:27:12.261Z"
+      "createdAt": "2026-12-13T09:44:50.482Z",
+      "updatedAt": "2026-12-13T09:44:50.482Z"
     },
     {
-      "id": "f4f9cbbe-d18f-4a69-bb42-1d0b5c666eaf",
+      "id": "a59bae87-2928-41a6-b83a-f3415a149233",
       "sourceSlug": "matrixone-official",
       "externalId": "matrixone-official-ecosystem-baseline",
       "canonicalUrl": "https://docs.matrixorigin.cn/en/v26.3.0.13/MatrixOne/Release-Notes/v22.0.6.0",
@@ -37737,8 +38595,8 @@
         ]
       },
       "contentHash": "5f5caf9b472c8d7c32666706d479a4805db1868cce912e64335fed1979af50ef",
-      "createdAt": "2026-12-13T04:27:12.320Z",
-      "updatedAt": "2026-12-13T04:27:12.320Z"
+      "createdAt": "2026-12-13T09:44:50.529Z",
+      "updatedAt": "2026-12-13T09:44:50.529Z"
     },
     {
       "id": "2055fe85-5680-4764-8227-7fc50aa63002",
@@ -37871,7 +38729,7 @@
       "updatedAt": "2026-12-03T15:04:08.307Z"
     },
     {
-      "id": "fe4659b8-5bc7-4029-a707-04e561ca6841",
+      "id": "2035ce5b-e69f-49e7-893d-d9d48c972bc1",
       "sourceSlug": "nda-policy",
       "externalId": "public-data-policy-strengthens-data-infrastructure",
       "canonicalUrl": "https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0110/20250106095112713400492_pc.html",
@@ -37897,8 +38755,8 @@
         ]
       },
       "contentHash": "37cf108fd34f31dd115df23dc46447f957f3f03762879de78cf3f6c36a7d5ebd",
-      "createdAt": "2026-12-13T04:27:12.295Z",
-      "updatedAt": "2026-12-13T04:27:12.295Z"
+      "createdAt": "2026-12-13T09:44:50.511Z",
+      "updatedAt": "2026-12-13T09:44:50.511Z"
     },
     {
       "id": "d8db052f-f108-423b-961a-275b949989b6",
@@ -38187,7 +39045,7 @@
       "updatedAt": "2026-10-24T15:57:28.621Z"
     },
     {
-      "id": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
+      "id": "23ba2175-d840-4229-9d52-a87459bde89f",
       "sourceSlug": "polardb-official",
       "externalId": "cloud-native-separation-becomes-database-design-axis",
       "canonicalUrl": "https://help.aliyun.com/zh/polardb",
@@ -38213,8 +39071,8 @@
         ]
       },
       "contentHash": "eca5c5e648a56ca19a9e520279b959501a49dbb9111b678d18385d9f798f779b",
-      "createdAt": "2026-12-13T04:27:12.263Z",
-      "updatedAt": "2026-12-13T04:27:12.263Z"
+      "createdAt": "2026-12-13T09:44:50.484Z",
+      "updatedAt": "2026-12-13T09:44:50.484Z"
     },
     {
       "id": "2b8db979-ac4a-416f-9884-1694c539eb9b",
@@ -38243,7 +39101,7 @@
       "updatedAt": "2026-12-08T23:33:38.298Z"
     },
     {
-      "id": "cff8b488-05dc-4c51-ae65-a75fb1c0b173",
+      "id": "5a9f3ff5-e49b-46db-9a2e-53c61adafbb4",
       "sourceSlug": "kingbase-official",
       "externalId": "kingbase-official-ecosystem-baseline",
       "canonicalUrl": "https://www.kingbase.com.cn/",
@@ -38270,8 +39128,8 @@
         ]
       },
       "contentHash": "8a723231b1d2c3a69ec4b852bd2fcc3669be333a5a7427adefbac964ba265361",
-      "createdAt": "2026-12-13T04:27:12.311Z",
-      "updatedAt": "2026-12-13T04:27:12.311Z"
+      "createdAt": "2026-12-13T09:44:50.522Z",
+      "updatedAt": "2026-12-13T09:44:50.522Z"
     },
     {
       "id": "44119816-5030-4b8e-9110-db0dc567c5e7",
@@ -38430,7 +39288,7 @@
       "updatedAt": "2026-11-25T21:42:29.222Z"
     },
     {
-      "id": "e90ff3bf-0809-4999-b4a9-748062d9b936",
+      "id": "7a96a2cb-6eda-44cf-b0b8-9f233afcc6ff",
       "sourceSlug": "vastbase-official",
       "externalId": "vastbase-official-ecosystem-baseline",
       "canonicalUrl": "https://www.vastdata.com.cn/",
@@ -38457,8 +39315,8 @@
         ]
       },
       "contentHash": "52dc7066962a26eab9407b2554acc7a814c2cbe79cb0bbc442484d262bc2e32b",
-      "createdAt": "2026-12-13T04:27:12.318Z",
-      "updatedAt": "2026-12-13T04:27:12.318Z"
+      "createdAt": "2026-12-13T09:44:50.528Z",
+      "updatedAt": "2026-12-13T09:44:50.528Z"
     },
     {
       "id": "7279ff48-7362-44ac-9068-de50cf085dc8",
@@ -38565,7 +39423,7 @@
       "updatedAt": "2026-12-01T02:05:23.464Z"
     },
     {
-      "id": "f310b8f6-16ed-4889-b365-213c33e5ff51",
+      "id": "d8d280d6-c4e1-487d-ae9d-e0e51ff058b6",
       "sourceSlug": "caict-database",
       "externalId": "database-selection-requires-evidence-led-cost-model",
       "canonicalUrl": "https://www.caict.ac.cn/kxyj/qwfb/bps",
@@ -38591,8 +39449,8 @@
         ]
       },
       "contentHash": "7b5f61ef50636d7a0a6513a13a5e7da7102a7ef9215fc2ed255649e2228fab1d",
-      "createdAt": "2026-12-13T04:27:12.297Z",
-      "updatedAt": "2026-12-13T04:27:12.297Z"
+      "createdAt": "2026-12-13T09:44:50.512Z",
+      "updatedAt": "2026-12-13T09:44:50.512Z"
     },
     {
       "id": "400f73ea-5045-4ebd-9fc9-19a96ec670c1",
@@ -38621,7 +39479,7 @@
       "updatedAt": "2026-12-11T05:53:01.149Z"
     },
     {
-      "id": "2fdb41c8-b6ba-4201-a1a2-4648220e87ec",
+      "id": "71afb91d-d313-42e3-a452-178bdff46c00",
       "sourceSlug": "sequoiadb-official",
       "externalId": "sequoiadb-official-ecosystem-baseline",
       "canonicalUrl": "https://www.sequoiadb.com/",
@@ -38648,8 +39506,8 @@
         ]
       },
       "contentHash": "4f266bd2adeb9d2a1197e20077e78de681b3c48657ac189938abe3bc281d2736",
-      "createdAt": "2026-12-13T04:27:12.319Z",
-      "updatedAt": "2026-12-13T04:27:12.319Z"
+      "createdAt": "2026-12-13T09:44:50.529Z",
+      "updatedAt": "2026-12-13T09:44:50.529Z"
     },
     {
       "id": "ce99411c-586d-4c32-9606-011a5b2e0893",
@@ -38704,7 +39562,7 @@
       "updatedAt": "2026-11-15T18:51:53.293Z"
     },
     {
-      "id": "2345bd57-5ec6-4505-b867-14116fcea21b",
+      "id": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
       "sourceSlug": "milvus-official",
       "externalId": "milvus-official-ecosystem-baseline",
       "canonicalUrl": "https://milvus.io/docs/zh/release_notes.md",
@@ -38731,8 +39589,8 @@
         ]
       },
       "contentHash": "8fced17acb19af9ec8b510bc06659f7ef1a6fb5f677eda4661b85cdb40e2664e",
-      "createdAt": "2026-12-13T04:27:12.267Z",
-      "updatedAt": "2026-12-13T04:27:12.267Z"
+      "createdAt": "2026-12-13T09:44:50.488Z",
+      "updatedAt": "2026-12-13T09:44:50.488Z"
     },
     {
       "id": "b9c44d8c-7f3f-4d90-ad5f-bd719670fece",
@@ -38839,7 +39697,7 @@
       "updatedAt": "2026-12-08T23:33:38.294Z"
     },
     {
-      "id": "11f8c815-b5e9-466e-ba95-0edd3af7f283",
+      "id": "f88e71f8-7022-47ef-bda8-8a54ea3035f1",
       "sourceSlug": "tc260-standard",
       "externalId": "database-security-standards-enter-procurement",
       "canonicalUrl": "https://www.tc260.org.cn/portal/article/2/20250915154109",
@@ -38865,8 +39723,8 @@
         ]
       },
       "contentHash": "8d6411f31a944da43b27d6c627bd9b3637302e3375fa300565a121a88c352c34",
-      "createdAt": "2026-12-13T04:27:12.270Z",
-      "updatedAt": "2026-12-13T04:27:12.270Z"
+      "createdAt": "2026-12-13T09:44:50.490Z",
+      "updatedAt": "2026-12-13T09:44:50.490Z"
     },
     {
       "id": "57d66ad7-a33e-4071-87dc-794000dde847",
@@ -39077,7 +39935,7 @@
       "updatedAt": "2026-11-27T21:17:21.402Z"
     },
     {
-      "id": "cd4edf1d-ab97-4071-8d24-7583bb4b26bc",
+      "id": "ba778844-7d14-48dd-8240-ce203964e82a",
       "sourceSlug": "doris-official",
       "externalId": "apache-doris-official-ecosystem-baseline",
       "canonicalUrl": "https://doris.apache.org/zh-CN/releases/all-release",
@@ -39104,8 +39962,8 @@
         ]
       },
       "contentHash": "ad103fdcbd545f50891ed53eaf37e912d45ba93f8e231b24262ccec94f0c34ee",
-      "createdAt": "2026-12-13T04:27:12.265Z",
-      "updatedAt": "2026-12-13T04:27:12.265Z"
+      "createdAt": "2026-12-13T09:44:50.485Z",
+      "updatedAt": "2026-12-13T09:44:50.485Z"
     },
     {
       "id": "5c41630a-42d6-4933-8c87-d8009af258d4",
@@ -39238,7 +40096,7 @@
       "updatedAt": "2026-11-23T23:55:12.020Z"
     },
     {
-      "id": "83bb86ce-d95c-4d89-8371-bf60b61f1320",
+      "id": "8246a345-fcc9-4a4d-94be-de3c23a35aae",
       "sourceSlug": "dameng-docs",
       "externalId": "migration-tooling-becomes-database-product-moat",
       "canonicalUrl": "https://eco.dameng.com/document/dm/zh-cn/start/index.html",
@@ -39264,8 +40122,8 @@
         ]
       },
       "contentHash": "407c80e3b8ea6856497967e3e77db51d934ae293caf95409d0012c5bd4751f99",
-      "createdAt": "2026-12-13T04:27:12.304Z",
-      "updatedAt": "2026-12-13T04:27:12.304Z"
+      "createdAt": "2026-12-13T09:44:50.517Z",
+      "updatedAt": "2026-12-13T09:44:50.517Z"
     },
     {
       "id": "ea16cfa3-e1a9-4d88-83e4-81af3fed4547",
@@ -39294,7 +40152,7 @@
       "updatedAt": "2026-12-08T23:33:38.299Z"
     },
     {
-      "id": "38d68571-53f3-4cb2-8e92-dd66423f5219",
+      "id": "32cb7b9c-039a-4907-b666-359534719d01",
       "sourceSlug": "infoq-cn-database",
       "externalId": "database-observability-enters-platform-engineering:evidence:1",
       "canonicalUrl": "https://www.infoq.cn/article/6T0SKldyjbU2ecDcujGW",
@@ -39320,8 +40178,8 @@
         ]
       },
       "contentHash": "da1a71b1d1a84658c6152e0094966bf513af8e552e5d4f0fcc48e7be231fd04c",
-      "createdAt": "2026-12-13T04:27:12.305Z",
-      "updatedAt": "2026-12-13T04:27:12.305Z"
+      "createdAt": "2026-12-13T09:44:50.519Z",
+      "updatedAt": "2026-12-13T09:44:50.519Z"
     }
   ],
   "signalObservations": [
@@ -39389,6 +40247,15 @@
       "observationCount": 4
     },
     {
+      "signalId": "0a0e68fd-6d59-4dc6-ac6b-d2202c871281",
+      "sourceSlug": "dtcc",
+      "externalId": "database-observability-enters-platform-engineering",
+      "observedUrl": "https://dtcc.it168.com/yichengxiangqing.html",
+      "firstSeenAt": "2026-07-25T09:02:04.185Z",
+      "lastSeenAt": "2026-12-13T09:44:50.518Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "0b79b021-714b-4da2-a76d-a5ca9ca74ea4",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.7-20261028-89fe0b9",
@@ -39416,15 +40283,6 @@
       "observationCount": 1
     },
     {
-      "signalId": "11f8c815-b5e9-466e-ba95-0edd3af7f283",
-      "sourceSlug": "tc260-standard",
-      "externalId": "data-security-law-raises-database-control-baseline",
-      "observedUrl": "https://www.tc260.org.cn/portal/article/2/20250915154109",
-      "firstSeenAt": "2026-07-25T09:02:04.162Z",
-      "lastSeenAt": "2026-12-13T04:27:12.270Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "13fc5155-b250-405a-a226-66f89c0d929a",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v26.3.23",
@@ -39432,15 +40290,6 @@
       "firstSeenAt": "2026-11-16T22:03:09.989Z",
       "lastSeenAt": "2026-11-26T21:32:47.936Z",
       "observationCount": 8
-    },
-    {
-      "signalId": "151aca28-a94f-4521-85a2-17c906ff4399",
-      "sourceSlug": "oceanbase-official",
-      "externalId": "oceanbase-official-ecosystem-baseline",
-      "observedUrl": "https://www.oceanbase.com/",
-      "firstSeenAt": "2026-07-14T01:53:12.717Z",
-      "lastSeenAt": "2026-12-13T04:27:12.313Z",
-      "observationCount": 1
     },
     {
       "signalId": "16ad13ea-1978-4dda-b7c4-585721536f2a",
@@ -39488,12 +40337,12 @@
       "observationCount": 5
     },
     {
-      "signalId": "1f0a8750-7cee-4433-bdba-b10d0e30edf0",
-      "sourceSlug": "sse-dameng-listing",
-      "externalId": "dameng-listing-marks-database-capital-milestone",
-      "observedUrl": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20240611_10758581.shtml",
-      "firstSeenAt": "2026-07-14T07:16:47.285Z",
-      "lastSeenAt": "2026-12-13T04:27:12.299Z",
+      "signalId": "2035ce5b-e69f-49e7-893d-d9d48c972bc1",
+      "sourceSlug": "nda-policy",
+      "externalId": "public-data-policy-strengthens-data-infrastructure",
+      "observedUrl": "https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0110/20250106095112713400492_pc.html",
+      "firstSeenAt": "2026-07-25T09:02:04.171Z",
+      "lastSeenAt": "2026-12-13T09:44:50.511Z",
       "observationCount": 1
     },
     {
@@ -39515,21 +40364,12 @@
       "observationCount": 4
     },
     {
-      "signalId": "22875df7-31e3-4368-b10f-79cadb30db61",
-      "sourceSlug": "tdengine-official",
-      "externalId": "tdengine-official-ecosystem-baseline",
-      "observedUrl": "https://docs.tdengine.com/release-history",
-      "firstSeenAt": "2026-07-14T01:53:12.722Z",
-      "lastSeenAt": "2026-12-13T04:27:12.322Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "2345bd57-5ec6-4505-b867-14116fcea21b",
-      "sourceSlug": "milvus-official",
-      "externalId": "specialized-databases-enter-composable-architecture",
-      "observedUrl": "https://milvus.io/docs/zh/release_notes.md",
-      "firstSeenAt": "2026-07-14T01:53:12.705Z",
-      "lastSeenAt": "2026-12-13T04:27:12.267Z",
+      "signalId": "23ba2175-d840-4229-9d52-a87459bde89f",
+      "sourceSlug": "polardb-official",
+      "externalId": "cloud-native-separation-becomes-database-design-axis",
+      "observedUrl": "https://help.aliyun.com/zh/polardb",
+      "firstSeenAt": "2026-07-14T01:53:12.702Z",
+      "lastSeenAt": "2026-12-13T09:44:50.484Z",
       "observationCount": 1
     },
     {
@@ -39587,15 +40427,6 @@
       "observationCount": 5
     },
     {
-      "signalId": "2fdb41c8-b6ba-4201-a1a2-4648220e87ec",
-      "sourceSlug": "sequoiadb-official",
-      "externalId": "sequoiadb-official-ecosystem-baseline",
-      "observedUrl": "https://www.sequoiadb.com/",
-      "firstSeenAt": "2026-07-14T01:53:12.721Z",
-      "lastSeenAt": "2026-12-13T04:27:12.319Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "2fe05904-0307-4123-b1f3-4e8fe6ddd833",
       "sourceSlug": "tdengine-releases",
       "externalId": "tag:github.com,2008:Repository/196353673/ver-3.4.1.7",
@@ -39605,12 +40436,48 @@
       "observationCount": 4
     },
     {
+      "signalId": "32cb7b9c-039a-4907-b666-359534719d01",
+      "sourceSlug": "infoq-cn-database",
+      "externalId": "database-observability-enters-platform-engineering:evidence:1",
+      "observedUrl": "https://www.infoq.cn/article/6T0SKldyjbU2ecDcujGW",
+      "firstSeenAt": "2026-07-14T07:16:47.288Z",
+      "lastSeenAt": "2026-12-13T09:44:50.519Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "32e77a43-299f-4f11-a77f-b1059374328e",
+      "sourceSlug": "goldendb-official",
+      "externalId": "financial-core-systems-drive-distributed-validation",
+      "observedUrl": "https://www.goldendb.com/",
+      "firstSeenAt": "2026-07-14T01:53:12.710Z",
+      "lastSeenAt": "2026-12-13T09:44:50.514Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "336450b6-8798-4fcc-a09f-96ccacff0937",
       "sourceSlug": "polardb-x-releases",
       "externalId": "tag:github.com,2008:Repository/417731747/polardbx-sql-5.4.19-20240625_17192948",
       "observedUrl": "https://github.com/polardb/polardbx-sql/releases/tag/polardbx-sql-5.4.19-20240625_17192948",
       "firstSeenAt": "2026-10-11T17:41:23.956Z",
       "lastSeenAt": "2026-10-11T17:41:23.956Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "34c07845-9e0d-48af-8308-9722d0980a03",
+      "sourceSlug": "gbase-official",
+      "externalId": "gbase-official-ecosystem-baseline",
+      "observedUrl": "https://www.gbase.cn/",
+      "firstSeenAt": "2026-07-14T01:53:12.716Z",
+      "lastSeenAt": "2026-12-13T09:44:50.523Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "3641d821-220f-4337-b7a0-d373716bc354",
+      "sourceSlug": "dameng-official",
+      "externalId": "dameng-official-ecosystem-baseline",
+      "observedUrl": "https://www.dameng.com/",
+      "firstSeenAt": "2026-07-14T01:53:12.714Z",
+      "lastSeenAt": "2026-12-13T09:44:50.520Z",
       "observationCount": 1
     },
     {
@@ -39632,30 +40499,12 @@
       "observationCount": 1
     },
     {
-      "signalId": "38d68571-53f3-4cb2-8e92-dd66423f5219",
-      "sourceSlug": "infoq-cn-database",
-      "externalId": "database-observability-enters-platform-engineering:evidence:1",
-      "observedUrl": "https://www.infoq.cn/article/6T0SKldyjbU2ecDcujGW",
-      "firstSeenAt": "2026-07-14T07:16:47.288Z",
-      "lastSeenAt": "2026-12-13T04:27:12.305Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "3a13575a-79cd-4d67-9bcd-01c240183a23",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.4-20261209-bb2beab",
       "observedUrl": "https://github.com/pingcap/tidb/releases/tag/v8.5.4-20261209-bb2beab",
       "firstSeenAt": "2026-12-08T23:33:38.294Z",
       "lastSeenAt": "2026-12-08T23:33:38.294Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "3c442925-8467-4b77-8083-71cc90376b5a",
-      "sourceSlug": "tidb-releases",
-      "externalId": "open-source-database-commercialization-separates-roles",
-      "observedUrl": "https://github.com/pingcap/tidb",
-      "firstSeenAt": "2026-07-14T01:53:12.711Z",
-      "lastSeenAt": "2026-12-13T04:27:12.301Z",
       "observationCount": 1
     },
     {
@@ -39722,15 +40571,6 @@
       "observationCount": 7
     },
     {
-      "signalId": "45f14cb2-79b7-44d7-9853-ace41f0dcb71",
-      "sourceSlug": "goldendb-official",
-      "externalId": "financial-core-systems-drive-distributed-validation",
-      "observedUrl": "https://www.goldendb.com/",
-      "firstSeenAt": "2026-07-14T01:53:12.710Z",
-      "lastSeenAt": "2026-12-13T04:27:12.300Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "475806ee-9aea-42ee-bebf-8790b4511a91",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v26.3.24",
@@ -39740,12 +40580,21 @@
       "observationCount": 6
     },
     {
-      "signalId": "4c80a0a5-def7-4bbd-a9d3-accea95a90f5",
-      "sourceSlug": "miit-policy",
-      "externalId": "xinchuang-expands-compatibility-evidence-demand",
-      "observedUrl": "https://www.miit.gov.cn/zwgk/zcwj",
-      "firstSeenAt": "2026-07-14T01:53:12.708Z",
-      "lastSeenAt": "2026-12-13T04:27:12.294Z",
+      "signalId": "4a7ce264-07a4-4b2e-831f-2adaa3579435",
+      "sourceSlug": "tidb-releases",
+      "externalId": "open-source-database-commercialization-separates-roles",
+      "observedUrl": "https://github.com/pingcap/tidb",
+      "firstSeenAt": "2026-07-14T01:53:12.711Z",
+      "lastSeenAt": "2026-12-13T09:44:50.515Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "4ab093d2-9e28-4267-a703-7c4fdf82a966",
+      "sourceSlug": "oceanbase-official",
+      "externalId": "distributed-sql-enters-mainstream-evaluation",
+      "observedUrl": "https://www.oceanbase.com/blog",
+      "firstSeenAt": "2026-07-14T01:53:12.700Z",
+      "lastSeenAt": "2026-12-13T09:44:50.481Z",
       "observationCount": 1
     },
     {
@@ -39830,12 +40679,57 @@
       "observationCount": 6
     },
     {
+      "signalId": "5a9f3ff5-e49b-46db-9a2e-53c61adafbb4",
+      "sourceSlug": "kingbase-official",
+      "externalId": "kingbase-official-ecosystem-baseline",
+      "observedUrl": "https://www.kingbase.com.cn/",
+      "firstSeenAt": "2026-07-14T01:53:12.714Z",
+      "lastSeenAt": "2026-12-13T09:44:50.522Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "5b37493c-65e3-4836-903f-0de212188e3e",
+      "sourceSlug": "miit-policy",
+      "externalId": "xinchuang-expands-compatibility-evidence-demand",
+      "observedUrl": "https://www.miit.gov.cn/zwgk/zcwj",
+      "firstSeenAt": "2026-07-14T01:53:12.708Z",
+      "lastSeenAt": "2026-12-13T09:44:50.510Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "5c41630a-42d6-4933-8c87-d8009af258d4",
       "sourceSlug": "polardb-x-releases",
       "externalId": "tag:github.com,2008:Repository/417731747/polardbx-5.4.19",
       "observedUrl": "https://github.com/polardb/polardbx-sql/releases/tag/polardbx-5.4.19",
       "firstSeenAt": "2026-10-11T17:41:23.958Z",
       "lastSeenAt": "2026-10-11T17:41:23.958Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "5e0e1c82-34c0-4a95-a72b-f1f89723178e",
+      "sourceSlug": "tdsql-official",
+      "externalId": "tdsql-official-ecosystem-baseline",
+      "observedUrl": "https://cloud.tencent.com/document/product/1376/125147",
+      "firstSeenAt": "2026-07-14T01:53:12.720Z",
+      "lastSeenAt": "2026-12-13T09:44:50.527Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "5ec2f200-15a5-4503-b0b5-b70f91bb205e",
+      "sourceSlug": "sse-dameng-listing",
+      "externalId": "dameng-listing-marks-database-capital-milestone",
+      "observedUrl": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20240611_10758581.shtml",
+      "firstSeenAt": "2026-07-14T07:16:47.285Z",
+      "lastSeenAt": "2026-12-13T09:44:50.513Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "5f82d04a-a4da-42d1-a0e3-f8a9ca223370",
+      "sourceSlug": "nebulagraph-official",
+      "externalId": "nebulagraph-official-ecosystem-baseline",
+      "observedUrl": "https://docs.nebula-graph.com.cn/3.8.0/20.appendix/release-notes",
+      "firstSeenAt": "2026-07-14T01:53:12.723Z",
+      "lastSeenAt": "2026-12-13T09:44:50.532Z",
       "observationCount": 1
     },
     {
@@ -39911,6 +40805,15 @@
       "observationCount": 6
     },
     {
+      "signalId": "6e438d73-56eb-4e60-8338-68a5017094b5",
+      "sourceSlug": "tidb-official",
+      "externalId": "distributed-sql-enters-mainstream-evaluation:evidence:1",
+      "observedUrl": "https://docs.pingcap.com/tidb/stable/release-notes",
+      "firstSeenAt": "2026-07-14T01:53:12.701Z",
+      "lastSeenAt": "2026-12-13T09:44:50.482Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "700da51e-40a2-4ba3-9d04-4b7af03e535b",
       "sourceSlug": "starrocks-releases",
       "externalId": "tag:github.com,2008:Repository/402945349/4.1.7",
@@ -39926,6 +40829,15 @@
       "observedUrl": "https://github.com/polardb/polardbx-sql/releases/tag/polardbx-sql-5.4.21-20260918_17897218",
       "firstSeenAt": "2026-10-11T17:41:23.950Z",
       "lastSeenAt": "2026-10-11T17:41:23.950Z",
+      "observationCount": 1
+    },
+    {
+      "signalId": "71afb91d-d313-42e3-a452-178bdff46c00",
+      "sourceSlug": "sequoiadb-official",
+      "externalId": "sequoiadb-official-ecosystem-baseline",
+      "observedUrl": "https://www.sequoiadb.com/",
+      "firstSeenAt": "2026-07-14T01:53:12.721Z",
+      "lastSeenAt": "2026-12-13T09:44:50.529Z",
       "observationCount": 1
     },
     {
@@ -39947,12 +40859,12 @@
       "observationCount": 1
     },
     {
-      "signalId": "7b8889db-7208-4ecf-b18c-a9486673eba3",
-      "sourceSlug": "opengauss-official",
-      "externalId": "opengauss-official-ecosystem-baseline",
-      "observedUrl": "https://opengauss.org/zh/news",
-      "firstSeenAt": "2026-07-14T01:53:12.718Z",
-      "lastSeenAt": "2026-12-13T04:27:12.315Z",
+      "signalId": "7a96a2cb-6eda-44cf-b0b8-9f233afcc6ff",
+      "sourceSlug": "vastbase-official",
+      "externalId": "vastbase-official-ecosystem-baseline",
+      "observedUrl": "https://www.vastdata.com.cn/",
+      "firstSeenAt": "2026-07-14T01:53:12.720Z",
+      "lastSeenAt": "2026-12-13T09:44:50.528Z",
       "observationCount": 1
     },
     {
@@ -39965,12 +40877,12 @@
       "observationCount": 1
     },
     {
-      "signalId": "83bb86ce-d95c-4d89-8371-bf60b61f1320",
+      "signalId": "8246a345-fcc9-4a4d-94be-de3c23a35aae",
       "sourceSlug": "dameng-docs",
       "externalId": "migration-tooling-becomes-database-product-moat",
       "observedUrl": "https://eco.dameng.com/document/dm/zh-cn/start/index.html",
       "firstSeenAt": "2026-07-14T01:53:12.712Z",
-      "lastSeenAt": "2026-12-13T04:27:12.304Z",
+      "lastSeenAt": "2026-12-13T09:44:50.517Z",
       "observationCount": 1
     },
     {
@@ -40037,15 +40949,6 @@
       "observationCount": 9
     },
     {
-      "signalId": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
-      "sourceSlug": "polardb-official",
-      "externalId": "cloud-native-separation-becomes-database-design-axis",
-      "observedUrl": "https://help.aliyun.com/zh/polardb",
-      "firstSeenAt": "2026-07-14T01:53:12.702Z",
-      "lastSeenAt": "2026-12-13T04:27:12.263Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "a12c43d5-85b6-4ec9-858a-7edc153c0a4c",
       "sourceSlug": "tdengine-releases",
       "externalId": "tag:github.com,2008:Repository/196353673/ver-3.4.1.13",
@@ -40071,6 +40974,15 @@
       "firstSeenAt": "2026-11-03T19:29:42.218Z",
       "lastSeenAt": "2026-11-16T22:03:10.000Z",
       "observationCount": 6
+    },
+    {
+      "signalId": "a59bae87-2928-41a6-b83a-f3415a149233",
+      "sourceSlug": "matrixone-official",
+      "externalId": "matrixone-official-ecosystem-baseline",
+      "observedUrl": "https://docs.matrixorigin.cn/en/v26.3.0.13/MatrixOne/Release-Notes/v22.0.6.0",
+      "firstSeenAt": "2026-07-14T01:53:12.721Z",
+      "lastSeenAt": "2026-12-13T09:44:50.529Z",
+      "observationCount": 1
     },
     {
       "signalId": "a73af311-fb1c-4dd8-b7ad-ffe87107dd46",
@@ -40145,6 +41057,15 @@
       "observationCount": 7
     },
     {
+      "signalId": "b73ccced-b4b6-4f85-944f-264093dc5c18",
+      "sourceSlug": "tdengine-official",
+      "externalId": "tdengine-official-ecosystem-baseline",
+      "observedUrl": "https://docs.tdengine.com/release-history",
+      "firstSeenAt": "2026-07-14T01:53:12.722Z",
+      "lastSeenAt": "2026-12-13T09:44:50.531Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "b755e206-f960-4025-8437-adbd6cf06838",
       "sourceSlug": "oceanbase-releases",
       "externalId": "tag:github.com,2008:Repository/372536760/v4.6.0_CE",
@@ -40152,6 +41073,15 @@
       "firstSeenAt": "2026-10-11T17:41:23.998Z",
       "lastSeenAt": "2026-10-30T18:00:22.088Z",
       "observationCount": 4
+    },
+    {
+      "signalId": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
+      "sourceSlug": "milvus-official",
+      "externalId": "specialized-databases-enter-composable-architecture",
+      "observedUrl": "https://milvus.io/docs/zh/release_notes.md",
+      "firstSeenAt": "2026-07-14T01:53:12.705Z",
+      "lastSeenAt": "2026-12-13T09:44:50.488Z",
+      "observationCount": 1
     },
     {
       "signalId": "b9c44d8c-7f3f-4d90-ad5f-bd719670fece",
@@ -40172,6 +41102,15 @@
       "observationCount": 1
     },
     {
+      "signalId": "ba778844-7d14-48dd-8240-ce203964e82a",
+      "sourceSlug": "doris-official",
+      "externalId": "realtime-analytics-connects-to-lakehouse",
+      "observedUrl": "https://doris.apache.org/zh-CN/releases/all-release",
+      "firstSeenAt": "2026-07-14T01:53:12.704Z",
+      "lastSeenAt": "2026-12-13T09:44:50.485Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "baa41ce4-59d9-4c94-b498-d5e252b5eadd",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.4-20260929-51ac745",
@@ -40181,12 +41120,12 @@
       "observationCount": 4
     },
     {
-      "signalId": "c1e70922-9d9f-4460-a832-9d05c71a9660",
-      "sourceSlug": "starrocks-official",
-      "externalId": "realtime-analytics-connects-to-lakehouse:evidence:1",
-      "observedUrl": "https://docs.starrocks.io/zh/docs/release_notes",
-      "firstSeenAt": "2026-07-14T01:53:12.705Z",
-      "lastSeenAt": "2026-12-13T04:27:12.266Z",
+      "signalId": "c1ad462c-93cf-46ff-b112-d12a65771cae",
+      "sourceSlug": "polardb-official",
+      "externalId": "managed-database-procurement-shifts-to-unit-economics",
+      "observedUrl": "https://help.aliyun.com/zh/polardb/polardb-for-xscale/release-notes-11",
+      "firstSeenAt": "2026-07-14T07:16:47.287Z",
+      "lastSeenAt": "2026-12-13T09:44:50.516Z",
       "observationCount": 1
     },
     {
@@ -40206,24 +41145,6 @@
       "firstSeenAt": "2026-12-03T15:04:08.297Z",
       "lastSeenAt": "2026-12-08T23:33:38.297Z",
       "observationCount": 4
-    },
-    {
-      "signalId": "c4541080-939a-4f2c-b342-5fed25281bab",
-      "sourceSlug": "dtcc",
-      "externalId": "database-observability-enters-platform-engineering",
-      "observedUrl": "https://dtcc.it168.com/yichengxiangqing.html",
-      "firstSeenAt": "2026-07-25T09:02:04.185Z",
-      "lastSeenAt": "2026-12-13T04:27:12.305Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "c463af46-4140-4a93-beb7-098f7aece631",
-      "sourceSlug": "dameng-official",
-      "externalId": "dameng-official-ecosystem-baseline",
-      "observedUrl": "https://www.dameng.com/",
-      "firstSeenAt": "2026-07-14T01:53:12.714Z",
-      "lastSeenAt": "2026-12-13T04:27:12.309Z",
-      "observationCount": 1
     },
     {
       "signalId": "c6abd561-506d-4a39-98ac-ee0462bc158c",
@@ -40262,15 +41183,6 @@
       "observationCount": 5
     },
     {
-      "signalId": "cd4edf1d-ab97-4071-8d24-7583bb4b26bc",
-      "sourceSlug": "doris-official",
-      "externalId": "realtime-analytics-connects-to-lakehouse",
-      "observedUrl": "https://doris.apache.org/zh-CN/releases/all-release",
-      "firstSeenAt": "2026-07-14T01:53:12.704Z",
-      "lastSeenAt": "2026-12-13T04:27:12.265Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "ce99411c-586d-4c32-9606-011a5b2e0893",
       "sourceSlug": "starrocks-releases",
       "externalId": "tag:github.com,2008:Repository/402945349/3.5.20",
@@ -40280,24 +41192,6 @@
       "observationCount": 8
     },
     {
-      "signalId": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
-      "sourceSlug": "tidb-official",
-      "externalId": "distributed-sql-enters-mainstream-evaluation:evidence:1",
-      "observedUrl": "https://docs.pingcap.com/tidb/stable/release-notes",
-      "firstSeenAt": "2026-07-14T01:53:12.701Z",
-      "lastSeenAt": "2026-12-13T04:27:12.261Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "cff8b488-05dc-4c51-ae65-a75fb1c0b173",
-      "sourceSlug": "kingbase-official",
-      "externalId": "kingbase-official-ecosystem-baseline",
-      "observedUrl": "https://www.kingbase.com.cn/",
-      "firstSeenAt": "2026-07-14T01:53:12.714Z",
-      "lastSeenAt": "2026-12-13T04:27:12.311Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "d0a3f18e-e149-455a-9437-f34fbb1ef024",
       "sourceSlug": "oceanbase-releases",
       "externalId": "tag:github.com,2008:Repository/372536760/v4.4.1_CE_HF3",
@@ -40305,15 +41199,6 @@
       "firstSeenAt": "2026-10-11T17:41:24.002Z",
       "lastSeenAt": "2026-10-30T18:00:22.092Z",
       "observationCount": 4
-    },
-    {
-      "signalId": "d0ed9b8b-816e-4e89-9b2a-9f114add2a6e",
-      "sourceSlug": "tdsql-official",
-      "externalId": "tdsql-official-ecosystem-baseline",
-      "observedUrl": "https://cloud.tencent.com/document/product/1376/125147",
-      "firstSeenAt": "2026-07-14T01:53:12.720Z",
-      "lastSeenAt": "2026-12-13T04:27:12.317Z",
-      "observationCount": 1
     },
     {
       "signalId": "d15e4fe8-19b3-47b5-ac79-4657c387c72a",
@@ -40361,6 +41246,15 @@
       "observationCount": 5
     },
     {
+      "signalId": "d8d280d6-c4e1-487d-ae9d-e0e51ff058b6",
+      "sourceSlug": "caict-database",
+      "externalId": "database-benchmark-governance-matures",
+      "observedUrl": "https://www.caict.ac.cn/kxyj/qwfb/bps",
+      "firstSeenAt": "2026-07-14T01:53:12.709Z",
+      "lastSeenAt": "2026-12-13T09:44:50.512Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "d8db052f-f108-423b-961a-275b949989b6",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.8-20261107-c1ce72e",
@@ -40379,15 +41273,6 @@
       "observationCount": 4
     },
     {
-      "signalId": "db9f29ee-e292-49da-83ec-523556f9bd68",
-      "sourceSlug": "gbase-official",
-      "externalId": "gbase-official-ecosystem-baseline",
-      "observedUrl": "https://www.gbase.cn/",
-      "firstSeenAt": "2026-07-14T01:53:12.716Z",
-      "lastSeenAt": "2026-12-13T04:27:12.312Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "dcbcff04-5b57-4210-8f8a-120b23a58e86",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.5-20260929-0ead5d2",
@@ -40397,6 +41282,15 @@
       "observationCount": 5
     },
     {
+      "signalId": "de13893d-ef17-42b2-afb3-c4ac390545a9",
+      "sourceSlug": "opengauss-official",
+      "externalId": "opengauss-official-ecosystem-baseline",
+      "observedUrl": "https://opengauss.org/zh/news",
+      "firstSeenAt": "2026-07-14T01:53:12.718Z",
+      "lastSeenAt": "2026-12-13T09:44:50.525Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "de412414-5774-4950-a1d9-962a0a41d0d5",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v7.5.0-20260929-2a6d979",
@@ -40404,15 +41298,6 @@
       "firstSeenAt": "2026-10-11T17:41:24.046Z",
       "lastSeenAt": "2026-10-12T21:16:47.909Z",
       "observationCount": 2
-    },
-    {
-      "signalId": "dfc20a7b-bf24-4517-89ea-430dd368c48d",
-      "sourceSlug": "nebulagraph-official",
-      "externalId": "nebulagraph-official-ecosystem-baseline",
-      "observedUrl": "https://docs.nebula-graph.com.cn/3.8.0/20.appendix/release-notes",
-      "firstSeenAt": "2026-07-14T01:53:12.723Z",
-      "lastSeenAt": "2026-12-13T04:27:12.323Z",
-      "observationCount": 1
     },
     {
       "signalId": "dffb2b19-eed2-46e9-b671-8cb904e08784",
@@ -40451,6 +41336,15 @@
       "observationCount": 4
     },
     {
+      "signalId": "e24192ef-03f3-4d54-b0b8-ce35659bb6e6",
+      "sourceSlug": "oceanbase-official",
+      "externalId": "oceanbase-official-ecosystem-baseline",
+      "observedUrl": "https://www.oceanbase.com/",
+      "firstSeenAt": "2026-07-14T01:53:12.717Z",
+      "lastSeenAt": "2026-12-13T09:44:50.524Z",
+      "observationCount": 1
+    },
+    {
       "signalId": "e24827ce-e0c6-4418-a85b-22913ed6013b",
       "sourceSlug": "starrocks-releases",
       "externalId": "tag:github.com,2008:Repository/402945349/4.1.9",
@@ -40476,15 +41370,6 @@
       "firstSeenAt": "2026-10-21T17:13:23.541Z",
       "lastSeenAt": "2026-11-06T19:25:13.455Z",
       "observationCount": 6
-    },
-    {
-      "signalId": "e90ff3bf-0809-4999-b4a9-748062d9b936",
-      "sourceSlug": "vastbase-official",
-      "externalId": "vastbase-official-ecosystem-baseline",
-      "observedUrl": "https://www.vastdata.com.cn/",
-      "firstSeenAt": "2026-07-14T01:53:12.720Z",
-      "lastSeenAt": "2026-12-13T04:27:12.318Z",
-      "observationCount": 1
     },
     {
       "signalId": "ea16cfa3-e1a9-4d88-83e4-81af3fed4547",
@@ -40514,15 +41399,6 @@
       "observationCount": 11
     },
     {
-      "signalId": "eee2bede-e710-41ed-ad70-9728ec8f9f1a",
-      "sourceSlug": "oceanbase-official",
-      "externalId": "distributed-sql-enters-mainstream-evaluation",
-      "observedUrl": "https://www.oceanbase.com/blog",
-      "firstSeenAt": "2026-07-14T01:53:12.700Z",
-      "lastSeenAt": "2026-12-13T04:27:12.260Z",
-      "observationCount": 1
-    },
-    {
       "signalId": "ef5f1f2b-3b4d-4fc1-87bb-a64767201e0a",
       "sourceSlug": "tidb-releases",
       "externalId": "tag:github.com,2008:Repository/41986369/v8.5.7-20261116-d9cf14e",
@@ -40532,21 +41408,12 @@
       "observationCount": 5
     },
     {
-      "signalId": "f310b8f6-16ed-4889-b365-213c33e5ff51",
-      "sourceSlug": "caict-database",
-      "externalId": "database-benchmark-governance-matures",
-      "observedUrl": "https://www.caict.ac.cn/kxyj/qwfb/bps",
-      "firstSeenAt": "2026-07-14T01:53:12.709Z",
-      "lastSeenAt": "2026-12-13T04:27:12.297Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "f4f9cbbe-d18f-4a69-bb42-1d0b5c666eaf",
-      "sourceSlug": "matrixone-official",
-      "externalId": "matrixone-official-ecosystem-baseline",
-      "observedUrl": "https://docs.matrixorigin.cn/en/v26.3.0.13/MatrixOne/Release-Notes/v22.0.6.0",
-      "firstSeenAt": "2026-07-14T01:53:12.721Z",
-      "lastSeenAt": "2026-12-13T04:27:12.320Z",
+      "signalId": "f05ed7b0-a6a0-4338-b19d-2fe6344a9e72",
+      "sourceSlug": "gaussdb-official",
+      "externalId": "gaussdb-official-ecosystem-baseline",
+      "observedUrl": "https://www.huaweicloud.com/product/gaussdb.html",
+      "firstSeenAt": "2026-07-14T01:53:12.719Z",
+      "lastSeenAt": "2026-12-13T09:44:50.526Z",
       "observationCount": 1
     },
     {
@@ -40559,30 +41426,21 @@
       "observationCount": 7
     },
     {
-      "signalId": "f864c9b4-8890-46f1-9e06-ad6d3c25c977",
-      "sourceSlug": "gaussdb-official",
-      "externalId": "gaussdb-official-ecosystem-baseline",
-      "observedUrl": "https://www.huaweicloud.com/product/gaussdb.html",
-      "firstSeenAt": "2026-07-14T01:53:12.719Z",
-      "lastSeenAt": "2026-12-13T04:27:12.315Z",
+      "signalId": "f88e71f8-7022-47ef-bda8-8a54ea3035f1",
+      "sourceSlug": "tc260-standard",
+      "externalId": "data-security-law-raises-database-control-baseline",
+      "observedUrl": "https://www.tc260.org.cn/portal/article/2/20250915154109",
+      "firstSeenAt": "2026-07-25T09:02:04.162Z",
+      "lastSeenAt": "2026-12-13T09:44:50.490Z",
       "observationCount": 1
     },
     {
-      "signalId": "fc097c1b-a038-4641-9bdd-ae85ccb1a171",
-      "sourceSlug": "polardb-official",
-      "externalId": "managed-database-procurement-shifts-to-unit-economics",
-      "observedUrl": "https://help.aliyun.com/zh/polardb/polardb-for-xscale/release-notes-11",
-      "firstSeenAt": "2026-07-14T07:16:47.287Z",
-      "lastSeenAt": "2026-12-13T04:27:12.302Z",
-      "observationCount": 1
-    },
-    {
-      "signalId": "fe4659b8-5bc7-4029-a707-04e561ca6841",
-      "sourceSlug": "nda-policy",
-      "externalId": "public-data-policy-strengthens-data-infrastructure",
-      "observedUrl": "https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0110/20250106095112713400492_pc.html",
-      "firstSeenAt": "2026-07-25T09:02:04.171Z",
-      "lastSeenAt": "2026-12-13T04:27:12.295Z",
+      "signalId": "fd0f9c3e-1656-4382-99cb-fae892b52027",
+      "sourceSlug": "starrocks-official",
+      "externalId": "realtime-analytics-connects-to-lakehouse:evidence:1",
+      "observedUrl": "https://docs.starrocks.io/zh/docs/release_notes",
+      "firstSeenAt": "2026-07-14T01:53:12.705Z",
+      "lastSeenAt": "2026-12-13T09:44:50.486Z",
       "observationCount": 1
     },
     {
@@ -43293,9 +44151,9 @@
     },
     {
       "id": "initial:06ee6e97df1e1d76f0fbbccc5f6106033b7e7386d3c8c1207d11cf833b5f5606",
-      "signalId": "2345bd57-5ec6-4505-b867-14116fcea21b",
+      "signalId": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
       "sourceSlug": "milvus-official",
-      "observedAt": "2026-12-13T04:27:12.267Z",
+      "observedAt": "2026-12-13T09:44:50.488Z",
       "countDelta": 1
     },
     {
@@ -43314,9 +44172,9 @@
     },
     {
       "id": "initial:0e70b13cb6ad0c64c01200a54564d9ec1f44a13dd5925e01b4ac73fd3d2117c9",
-      "signalId": "22875df7-31e3-4368-b10f-79cadb30db61",
+      "signalId": "b73ccced-b4b6-4f85-944f-264093dc5c18",
       "sourceSlug": "tdengine-official",
-      "observedAt": "2026-12-13T04:27:12.322Z",
+      "observedAt": "2026-12-13T09:44:50.531Z",
       "countDelta": 1
     },
     {
@@ -43349,9 +44207,9 @@
     },
     {
       "id": "initial:118dea77981b2e163634e83c7635439d7721fe3f64038aea481c3875fe16059f",
-      "signalId": "cff8b488-05dc-4c51-ae65-a75fb1c0b173",
+      "signalId": "5a9f3ff5-e49b-46db-9a2e-53c61adafbb4",
       "sourceSlug": "kingbase-official",
-      "observedAt": "2026-12-13T04:27:12.311Z",
+      "observedAt": "2026-12-13T09:44:50.522Z",
       "countDelta": 1
     },
     {
@@ -43398,9 +44256,9 @@
     },
     {
       "id": "initial:1a7308b47f5709ea869edd7b6ad989c67a36831a58f28c54d336fda37c978116",
-      "signalId": "3c442925-8467-4b77-8083-71cc90376b5a",
+      "signalId": "4a7ce264-07a4-4b2e-831f-2adaa3579435",
       "sourceSlug": "tidb-releases",
-      "observedAt": "2026-12-13T04:27:12.301Z",
+      "observedAt": "2026-12-13T09:44:50.515Z",
       "countDelta": 1
     },
     {
@@ -43412,9 +44270,9 @@
     },
     {
       "id": "initial:22c2e5b826e823da3fd35ebe9abc4c9925bc9a897a4b5c2afcd6cab28c6b80f0",
-      "signalId": "151aca28-a94f-4521-85a2-17c906ff4399",
+      "signalId": "e24192ef-03f3-4d54-b0b8-ce35659bb6e6",
       "sourceSlug": "oceanbase-official",
-      "observedAt": "2026-12-13T04:27:12.313Z",
+      "observedAt": "2026-12-13T09:44:50.524Z",
       "countDelta": 1
     },
     {
@@ -43426,9 +44284,9 @@
     },
     {
       "id": "initial:2b358e8d7565cde134aaab834ac0d7ac1dc74cc383d458ec40104d5613b9970b",
-      "signalId": "7b8889db-7208-4ecf-b18c-a9486673eba3",
+      "signalId": "de13893d-ef17-42b2-afb3-c4ac390545a9",
       "sourceSlug": "opengauss-official",
-      "observedAt": "2026-12-13T04:27:12.315Z",
+      "observedAt": "2026-12-13T09:44:50.525Z",
       "countDelta": 1
     },
     {
@@ -43447,9 +44305,9 @@
     },
     {
       "id": "initial:347bf6a101df6b06b125b83d52e219bdcfb5619c56c67c57677ac3af936cb845",
-      "signalId": "dfc20a7b-bf24-4517-89ea-430dd368c48d",
+      "signalId": "5f82d04a-a4da-42d1-a0e3-f8a9ca223370",
       "sourceSlug": "nebulagraph-official",
-      "observedAt": "2026-12-13T04:27:12.323Z",
+      "observedAt": "2026-12-13T09:44:50.532Z",
       "countDelta": 1
     },
     {
@@ -43468,9 +44326,9 @@
     },
     {
       "id": "initial:3ffc1889d3f679aa2b2932224edd7b043f0a745d35ad50f2464c19598075c9f0",
-      "signalId": "38d68571-53f3-4cb2-8e92-dd66423f5219",
+      "signalId": "32cb7b9c-039a-4907-b666-359534719d01",
       "sourceSlug": "infoq-cn-database",
-      "observedAt": "2026-12-13T04:27:12.305Z",
+      "observedAt": "2026-12-13T09:44:50.519Z",
       "countDelta": 1
     },
     {
@@ -43489,9 +44347,9 @@
     },
     {
       "id": "initial:46cd2b4fef022ad7edc618d028a5c9bd5a9abba99366588a550bd366b84f980f",
-      "signalId": "f4f9cbbe-d18f-4a69-bb42-1d0b5c666eaf",
+      "signalId": "a59bae87-2928-41a6-b83a-f3415a149233",
       "sourceSlug": "matrixone-official",
-      "observedAt": "2026-12-13T04:27:12.320Z",
+      "observedAt": "2026-12-13T09:44:50.529Z",
       "countDelta": 1
     },
     {
@@ -43517,9 +44375,9 @@
     },
     {
       "id": "initial:499db0cc9f91096e28b5a0b4360e156d0115e8f06f4c1750352f7263ba018f5d",
-      "signalId": "db9f29ee-e292-49da-83ec-523556f9bd68",
+      "signalId": "34c07845-9e0d-48af-8308-9722d0980a03",
       "sourceSlug": "gbase-official",
-      "observedAt": "2026-12-13T04:27:12.312Z",
+      "observedAt": "2026-12-13T09:44:50.523Z",
       "countDelta": 1
     },
     {
@@ -43538,9 +44396,9 @@
     },
     {
       "id": "initial:4d29a0b75d85a18afaac1abd5be105eecab063008ca0626894a858989eac4142",
-      "signalId": "45f14cb2-79b7-44d7-9853-ace41f0dcb71",
+      "signalId": "32e77a43-299f-4f11-a77f-b1059374328e",
       "sourceSlug": "goldendb-official",
-      "observedAt": "2026-12-13T04:27:12.300Z",
+      "observedAt": "2026-12-13T09:44:50.514Z",
       "countDelta": 1
     },
     {
@@ -43580,9 +44438,9 @@
     },
     {
       "id": "initial:53a4b46f911f81aafaec713b96a1c570f88f3806317de59deb8d59ed70e5ef9a",
-      "signalId": "d0ed9b8b-816e-4e89-9b2a-9f114add2a6e",
+      "signalId": "5e0e1c82-34c0-4a95-a72b-f1f89723178e",
       "sourceSlug": "tdsql-official",
-      "observedAt": "2026-12-13T04:27:12.317Z",
+      "observedAt": "2026-12-13T09:44:50.527Z",
       "countDelta": 1
     },
     {
@@ -43706,23 +44564,23 @@
     },
     {
       "id": "initial:75e2e76c67a3853c744e9dd5d949adeb03b3530ab968a04188a521a46a14ed0b",
-      "signalId": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
+      "signalId": "23ba2175-d840-4229-9d52-a87459bde89f",
       "sourceSlug": "polardb-official",
-      "observedAt": "2026-12-13T04:27:12.263Z",
+      "observedAt": "2026-12-13T09:44:50.484Z",
       "countDelta": 1
     },
     {
       "id": "initial:75fa01ed111cfa2f51d88a302b4ea0590782a5ef2c51bbca9a45b6c8f23d58b6",
-      "signalId": "f864c9b4-8890-46f1-9e06-ad6d3c25c977",
+      "signalId": "f05ed7b0-a6a0-4338-b19d-2fe6344a9e72",
       "sourceSlug": "gaussdb-official",
-      "observedAt": "2026-12-13T04:27:12.315Z",
+      "observedAt": "2026-12-13T09:44:50.526Z",
       "countDelta": 1
     },
     {
       "id": "initial:76b9ce9e04d7d5ce1278a26f7f3f27012a1fd81c75a4dff93c2c2e3f43c30316",
-      "signalId": "e90ff3bf-0809-4999-b4a9-748062d9b936",
+      "signalId": "7a96a2cb-6eda-44cf-b0b8-9f233afcc6ff",
       "sourceSlug": "vastbase-official",
-      "observedAt": "2026-12-13T04:27:12.318Z",
+      "observedAt": "2026-12-13T09:44:50.528Z",
       "countDelta": 1
     },
     {
@@ -43755,16 +44613,16 @@
     },
     {
       "id": "initial:827abe9dd8ec8e9e213c6d0e03f2ffa85a271720fe789ae3b3bb296975967dbf",
-      "signalId": "c4541080-939a-4f2c-b342-5fed25281bab",
+      "signalId": "0a0e68fd-6d59-4dc6-ac6b-d2202c871281",
       "sourceSlug": "dtcc",
-      "observedAt": "2026-12-13T04:27:12.305Z",
+      "observedAt": "2026-12-13T09:44:50.518Z",
       "countDelta": 1
     },
     {
       "id": "initial:8627171f9aba28952ce62954f13e21bf871d7a5462781ae86c3b50947d183f83",
-      "signalId": "11f8c815-b5e9-466e-ba95-0edd3af7f283",
+      "signalId": "f88e71f8-7022-47ef-bda8-8a54ea3035f1",
       "sourceSlug": "tc260-standard",
-      "observedAt": "2026-12-13T04:27:12.270Z",
+      "observedAt": "2026-12-13T09:44:50.490Z",
       "countDelta": 1
     },
     {
@@ -43776,9 +44634,9 @@
     },
     {
       "id": "initial:871405f727c26abaf4a05a8fe4c53ef74c1dfabae878b0d0c0b5cc355b078aa9",
-      "signalId": "c1e70922-9d9f-4460-a832-9d05c71a9660",
+      "signalId": "fd0f9c3e-1656-4382-99cb-fae892b52027",
       "sourceSlug": "starrocks-official",
-      "observedAt": "2026-12-13T04:27:12.266Z",
+      "observedAt": "2026-12-13T09:44:50.486Z",
       "countDelta": 1
     },
     {
@@ -43797,9 +44655,9 @@
     },
     {
       "id": "initial:8f2a120b5d7538cc3dfb56102103fc755ff7d87889c97dbad28acaa73a9ea3d1",
-      "signalId": "4c80a0a5-def7-4bbd-a9d3-accea95a90f5",
+      "signalId": "5b37493c-65e3-4836-903f-0de212188e3e",
       "sourceSlug": "miit-policy",
-      "observedAt": "2026-12-13T04:27:12.294Z",
+      "observedAt": "2026-12-13T09:44:50.510Z",
       "countDelta": 1
     },
     {
@@ -43832,9 +44690,9 @@
     },
     {
       "id": "initial:98f3053318f96dd6bdf20f97ba97d8869b8e3a61e45a0adfbc06365f7ab90b3a",
-      "signalId": "1f0a8750-7cee-4433-bdba-b10d0e30edf0",
+      "signalId": "5ec2f200-15a5-4503-b0b5-b70f91bb205e",
       "sourceSlug": "sse-dameng-listing",
-      "observedAt": "2026-12-13T04:27:12.299Z",
+      "observedAt": "2026-12-13T09:44:50.513Z",
       "countDelta": 1
     },
     {
@@ -43881,9 +44739,9 @@
     },
     {
       "id": "initial:a43359140bbe535a880b3893d38bd5d51cf47d5819e667a6131b33b05ef1d509",
-      "signalId": "fe4659b8-5bc7-4029-a707-04e561ca6841",
+      "signalId": "2035ce5b-e69f-49e7-893d-d9d48c972bc1",
       "sourceSlug": "nda-policy",
-      "observedAt": "2026-12-13T04:27:12.295Z",
+      "observedAt": "2026-12-13T09:44:50.511Z",
       "countDelta": 1
     },
     {
@@ -43895,9 +44753,9 @@
     },
     {
       "id": "initial:a9975af020df3537ef1401fcdc97d967a6ff8637826527f42f53b70789595072",
-      "signalId": "fc097c1b-a038-4641-9bdd-ae85ccb1a171",
+      "signalId": "c1ad462c-93cf-46ff-b112-d12a65771cae",
       "sourceSlug": "polardb-official",
-      "observedAt": "2026-12-13T04:27:12.302Z",
+      "observedAt": "2026-12-13T09:44:50.516Z",
       "countDelta": 1
     },
     {
@@ -43916,16 +44774,16 @@
     },
     {
       "id": "initial:ae08f7264da026ec2da5c78882200bc6a48141a9c47afa1ae2c0a1b01c06a838",
-      "signalId": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
+      "signalId": "6e438d73-56eb-4e60-8338-68a5017094b5",
       "sourceSlug": "tidb-official",
-      "observedAt": "2026-12-13T04:27:12.261Z",
+      "observedAt": "2026-12-13T09:44:50.482Z",
       "countDelta": 1
     },
     {
       "id": "initial:aea1f04622dee2f1921fc34e6ea91f9d714af03a99c216d2f1d609deaeb890a6",
-      "signalId": "cd4edf1d-ab97-4071-8d24-7583bb4b26bc",
+      "signalId": "ba778844-7d14-48dd-8240-ce203964e82a",
       "sourceSlug": "doris-official",
-      "observedAt": "2026-12-13T04:27:12.265Z",
+      "observedAt": "2026-12-13T09:44:50.485Z",
       "countDelta": 1
     },
     {
@@ -43993,9 +44851,9 @@
     },
     {
       "id": "initial:c1f49f6759c95ffaa0a401d9a25c9c7974f1783ffeda31e09c731ffb97e0395a",
-      "signalId": "f310b8f6-16ed-4889-b365-213c33e5ff51",
+      "signalId": "d8d280d6-c4e1-487d-ae9d-e0e51ff058b6",
       "sourceSlug": "caict-database",
-      "observedAt": "2026-12-13T04:27:12.297Z",
+      "observedAt": "2026-12-13T09:44:50.512Z",
       "countDelta": 1
     },
     {
@@ -44042,9 +44900,9 @@
     },
     {
       "id": "initial:c944558ad47b47d0fbe22b1a4bb9375e5080b582d22ed3de7098eca21fcc147b",
-      "signalId": "eee2bede-e710-41ed-ad70-9728ec8f9f1a",
+      "signalId": "4ab093d2-9e28-4267-a703-7c4fdf82a966",
       "sourceSlug": "oceanbase-official",
-      "observedAt": "2026-12-13T04:27:12.260Z",
+      "observedAt": "2026-12-13T09:44:50.481Z",
       "countDelta": 1
     },
     {
@@ -44070,9 +44928,9 @@
     },
     {
       "id": "initial:d0401577d33cb836bbb455c934c416906cdadba06ec88525fbf83ee87fda1d45",
-      "signalId": "c463af46-4140-4a93-beb7-098f7aece631",
+      "signalId": "3641d821-220f-4337-b7a0-d373716bc354",
       "sourceSlug": "dameng-official",
-      "observedAt": "2026-12-13T04:27:12.309Z",
+      "observedAt": "2026-12-13T09:44:50.520Z",
       "countDelta": 1
     },
     {
@@ -44168,9 +45026,9 @@
     },
     {
       "id": "initial:e9c7ffd9bcbfb4fce93b7353581a6252b5165a31263ef7e219e21ecd08ef3587",
-      "signalId": "2fdb41c8-b6ba-4201-a1a2-4648220e87ec",
+      "signalId": "71afb91d-d313-42e3-a452-178bdff46c00",
       "sourceSlug": "sequoiadb-official",
-      "observedAt": "2026-12-13T04:27:12.319Z",
+      "observedAt": "2026-12-13T09:44:50.529Z",
       "countDelta": 1
     },
     {
@@ -44231,9 +45089,9 @@
     },
     {
       "id": "initial:f867e0f03befabfd9a6158ba9cfdc548550c594485dceb8a2e7e2b9a3624681e",
-      "signalId": "83bb86ce-d95c-4d89-8371-bf60b61f1320",
+      "signalId": "8246a345-fcc9-4a4d-94be-de3c23a35aae",
       "sourceSlug": "dameng-docs",
-      "observedAt": "2026-12-13T04:27:12.304Z",
+      "observedAt": "2026-12-13T09:44:50.517Z",
       "countDelta": 1
     },
     {
@@ -49812,28 +50670,28 @@
   "eventSignals": [
     {
       "eventId": "0637c3c6-69dd-40da-af2c-512622025fbe",
-      "signalId": "db9f29ee-e292-49da-83ec-523556f9bd68",
+      "signalId": "34c07845-9e0d-48af-8308-9722d0980a03",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.716Z"
     },
     {
       "eventId": "06968103-46fe-48bc-aad7-93bebb49a956",
-      "signalId": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
+      "signalId": "23ba2175-d840-4229-9d52-a87459bde89f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.719Z"
     },
     {
       "eventId": "06968103-46fe-48bc-aad7-93bebb49a956",
-      "signalId": "fc097c1b-a038-4641-9bdd-ae85ccb1a171",
+      "signalId": "c1ad462c-93cf-46ff-b112-d12a65771cae",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T07:16:47.292Z"
     },
     {
       "eventId": "0b14e460-544d-4e72-afe3-d17bcd0c6d93",
-      "signalId": "e90ff3bf-0809-4999-b4a9-748062d9b936",
+      "signalId": "7a96a2cb-6eda-44cf-b0b8-9f233afcc6ff",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.720Z"
@@ -49847,7 +50705,14 @@
     },
     {
       "eventId": "136dc71a-03ce-4b83-a04f-1fd0df8a8bfc",
-      "signalId": "38d68571-53f3-4cb2-8e92-dd66423f5219",
+      "signalId": "0a0e68fd-6d59-4dc6-ac6b-d2202c871281",
+      "evidenceRole": "primary",
+      "relevanceScore": 100,
+      "createdAt": "2026-07-25T09:02:04.186Z"
+    },
+    {
+      "eventId": "136dc71a-03ce-4b83-a04f-1fd0df8a8bfc",
+      "signalId": "32cb7b9c-039a-4907-b666-359534719d01",
       "evidenceRole": "primary",
       "relevanceScore": 90,
       "createdAt": "2026-07-14T07:16:47.288Z"
@@ -49860,13 +50725,6 @@
       "createdAt": "2026-07-14T01:53:12.713Z"
     },
     {
-      "eventId": "136dc71a-03ce-4b83-a04f-1fd0df8a8bfc",
-      "signalId": "c4541080-939a-4f2c-b342-5fed25281bab",
-      "evidenceRole": "primary",
-      "relevanceScore": 100,
-      "createdAt": "2026-07-25T09:02:04.186Z"
-    },
-    {
       "eventId": "15099fee-2c03-4bea-bdb8-232c70ad7e21",
       "signalId": "a494db78-d50e-4dc2-acf1-b98f9788fb61",
       "evidenceRole": "supporting",
@@ -49875,7 +50733,7 @@
     },
     {
       "eventId": "177440ad-0922-46ba-a2c4-6dfc7975550a",
-      "signalId": "c1e70922-9d9f-4460-a832-9d05c71a9660",
+      "signalId": "fd0f9c3e-1656-4382-99cb-fae892b52027",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.722Z"
@@ -49903,21 +50761,21 @@
     },
     {
       "eventId": "1cdfb1dd-6b7b-411b-a01d-0bdec24929be",
-      "signalId": "11f8c815-b5e9-466e-ba95-0edd3af7f283",
-      "evidenceRole": "primary",
-      "relevanceScore": 100,
-      "createdAt": "2026-07-25T09:02:04.175Z"
-    },
-    {
-      "eventId": "1cdfb1dd-6b7b-411b-a01d-0bdec24929be",
       "signalId": "4cc6705e-3d02-4437-b866-60b60fe16da3",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.710Z"
     },
     {
+      "eventId": "1cdfb1dd-6b7b-411b-a01d-0bdec24929be",
+      "signalId": "f88e71f8-7022-47ef-bda8-8a54ea3035f1",
+      "evidenceRole": "primary",
+      "relevanceScore": 100,
+      "createdAt": "2026-07-25T09:02:04.175Z"
+    },
+    {
       "eventId": "1fb96d72-6b09-4ce4-afc4-fe29687ad07a",
-      "signalId": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
+      "signalId": "6e438d73-56eb-4e60-8338-68a5017094b5",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.704Z"
@@ -49945,7 +50803,7 @@
     },
     {
       "eventId": "213383d0-db83-440b-ae47-feceaafeaf02",
-      "signalId": "83bb86ce-d95c-4d89-8371-bf60b61f1320",
+      "signalId": "8246a345-fcc9-4a4d-94be-de3c23a35aae",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.712Z"
@@ -49980,7 +50838,7 @@
     },
     {
       "eventId": "2f5aec7d-cc25-4fad-aa8d-f44580d969f9",
-      "signalId": "45f14cb2-79b7-44d7-9853-ace41f0dcb71",
+      "signalId": "32e77a43-299f-4f11-a77f-b1059374328e",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.717Z"
@@ -49994,7 +50852,7 @@
     },
     {
       "eventId": "34ca9e2f-06f8-40bc-a800-955efe256fc7",
-      "signalId": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
+      "signalId": "6e438d73-56eb-4e60-8338-68a5017094b5",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.718Z"
@@ -50113,21 +50971,21 @@
     },
     {
       "eventId": "564413dd-cab6-4c21-a995-8acf41f8cfd1",
-      "signalId": "f310b8f6-16ed-4889-b365-213c33e5ff51",
+      "signalId": "d8d280d6-c4e1-487d-ae9d-e0e51ff058b6",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.709Z"
     },
     {
       "eventId": "57b0b558-32e2-4dbf-a27f-faf0ef1f8a75",
-      "signalId": "7b8889db-7208-4ecf-b18c-a9486673eba3",
+      "signalId": "de13893d-ef17-42b2-afb3-c4ac390545a9",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.718Z"
     },
     {
       "eventId": "5c461283-b527-46ec-a935-7767ee96d4ae",
-      "signalId": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
+      "signalId": "23ba2175-d840-4229-9d52-a87459bde89f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.702Z"
@@ -50148,7 +51006,7 @@
     },
     {
       "eventId": "61e5b445-eaad-40b8-a22a-fdb17cbcb3ab",
-      "signalId": "f310b8f6-16ed-4889-b365-213c33e5ff51",
+      "signalId": "d8d280d6-c4e1-487d-ae9d-e0e51ff058b6",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.714Z"
@@ -50176,7 +51034,7 @@
     },
     {
       "eventId": "6950dc54-4634-43f6-a05e-14f893b0453b",
-      "signalId": "2345bd57-5ec6-4505-b867-14116fcea21b",
+      "signalId": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.706Z"
@@ -50197,7 +51055,7 @@
     },
     {
       "eventId": "6b3b25f1-b865-4dbb-a8ef-8cfb86615132",
-      "signalId": "151aca28-a94f-4521-85a2-17c906ff4399",
+      "signalId": "e24192ef-03f3-4d54-b0b8-ce35659bb6e6",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.717Z"
@@ -50218,7 +51076,7 @@
     },
     {
       "eventId": "6ef1c730-72d3-4a05-a910-63f81ecd0e38",
-      "signalId": "fe4659b8-5bc7-4029-a707-04e561ca6841",
+      "signalId": "2035ce5b-e69f-49e7-893d-d9d48c972bc1",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-25T09:02:04.172Z"
@@ -50232,7 +51090,7 @@
     },
     {
       "eventId": "71d83ec8-03b8-4a09-ad52-83caba926835",
-      "signalId": "3c442925-8467-4b77-8083-71cc90376b5a",
+      "signalId": "4a7ce264-07a4-4b2e-831f-2adaa3579435",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.711Z"
@@ -50246,14 +51104,14 @@
     },
     {
       "eventId": "74164318-0dda-4cf5-a364-43578aad928e",
-      "signalId": "a0f10ff8-c1c6-4735-8c08-9031b24e2abd",
+      "signalId": "23ba2175-d840-4229-9d52-a87459bde89f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.712Z"
     },
     {
       "eventId": "74164318-0dda-4cf5-a364-43578aad928e",
-      "signalId": "fc097c1b-a038-4641-9bdd-ae85ccb1a171",
+      "signalId": "c1ad462c-93cf-46ff-b112-d12a65771cae",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T07:16:47.287Z"
@@ -50267,7 +51125,7 @@
     },
     {
       "eventId": "79b0d6cf-1d11-4bcf-aa6c-81a7f63dace1",
-      "signalId": "2345bd57-5ec6-4505-b867-14116fcea21b",
+      "signalId": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.707Z"
@@ -50288,7 +51146,7 @@
     },
     {
       "eventId": "815fab9d-832e-44a8-aeb7-1eee0de91fa8",
-      "signalId": "1f0a8750-7cee-4433-bdba-b10d0e30edf0",
+      "signalId": "5ec2f200-15a5-4503-b0b5-b70f91bb205e",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T07:16:47.285Z"
@@ -50309,7 +51167,7 @@
     },
     {
       "eventId": "87681a30-b3e4-4bab-a288-fe76305582ad",
-      "signalId": "c463af46-4140-4a93-beb7-098f7aece631",
+      "signalId": "3641d821-220f-4337-b7a0-d373716bc354",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.714Z"
@@ -50323,7 +51181,7 @@
     },
     {
       "eventId": "89bf8245-95ca-4a72-aded-2a9677a68ead",
-      "signalId": "2fdb41c8-b6ba-4201-a1a2-4648220e87ec",
+      "signalId": "71afb91d-d313-42e3-a452-178bdff46c00",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.721Z"
@@ -50386,17 +51244,17 @@
     },
     {
       "eventId": "9af2ada5-876e-4bc7-a8cb-5c2f6a82ecbb",
-      "signalId": "11f8c815-b5e9-466e-ba95-0edd3af7f283",
-      "evidenceRole": "primary",
-      "relevanceScore": 100,
-      "createdAt": "2026-07-25T09:02:04.163Z"
-    },
-    {
-      "eventId": "9af2ada5-876e-4bc7-a8cb-5c2f6a82ecbb",
       "signalId": "36d66e90-e6cb-41c0-a068-48a89faf4676",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.707Z"
+    },
+    {
+      "eventId": "9af2ada5-876e-4bc7-a8cb-5c2f6a82ecbb",
+      "signalId": "f88e71f8-7022-47ef-bda8-8a54ea3035f1",
+      "evidenceRole": "primary",
+      "relevanceScore": 100,
+      "createdAt": "2026-07-25T09:02:04.163Z"
     },
     {
       "eventId": "9cac362a-9ff6-4c31-a2ae-5863475fb6fc",
@@ -50407,7 +51265,7 @@
     },
     {
       "eventId": "9d2da4ba-eb97-4972-a126-deb67b3eba36",
-      "signalId": "d0ed9b8b-816e-4e89-9b2a-9f114add2a6e",
+      "signalId": "5e0e1c82-34c0-4a95-a72b-f1f89723178e",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.720Z"
@@ -50435,21 +51293,21 @@
     },
     {
       "eventId": "a78e6886-1c40-4e62-af71-2092bd552c97",
-      "signalId": "cf1e4e6b-22d6-46a0-afd0-cc4fa780cffa",
-      "evidenceRole": "primary",
-      "relevanceScore": 90,
-      "createdAt": "2026-07-14T01:53:12.701Z"
-    },
-    {
-      "eventId": "a78e6886-1c40-4e62-af71-2092bd552c97",
-      "signalId": "eee2bede-e710-41ed-ad70-9728ec8f9f1a",
+      "signalId": "4ab093d2-9e28-4267-a703-7c4fdf82a966",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.701Z"
     },
     {
+      "eventId": "a78e6886-1c40-4e62-af71-2092bd552c97",
+      "signalId": "6e438d73-56eb-4e60-8338-68a5017094b5",
+      "evidenceRole": "primary",
+      "relevanceScore": 90,
+      "createdAt": "2026-07-14T01:53:12.701Z"
+    },
+    {
       "eventId": "a7c95e2f-bb50-4d8b-a434-6770cc74885d",
-      "signalId": "22875df7-31e3-4368-b10f-79cadb30db61",
+      "signalId": "b73ccced-b4b6-4f85-944f-264093dc5c18",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.723Z"
@@ -50470,7 +51328,7 @@
     },
     {
       "eventId": "a8ba6adc-6c93-48e6-acf1-665b94585eab",
-      "signalId": "f864c9b4-8890-46f1-9e06-ad6d3c25c977",
+      "signalId": "f05ed7b0-a6a0-4338-b19d-2fe6344a9e72",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.719Z"
@@ -50505,14 +51363,14 @@
     },
     {
       "eventId": "b16402a0-e411-4b87-a02a-39e44ab20e5f",
-      "signalId": "cff8b488-05dc-4c51-ae65-a75fb1c0b173",
+      "signalId": "5a9f3ff5-e49b-46db-9a2e-53c61adafbb4",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.716Z"
     },
     {
       "eventId": "bd6937db-86f6-4e2f-af16-6b2bb6b970c7",
-      "signalId": "45f14cb2-79b7-44d7-9853-ace41f0dcb71",
+      "signalId": "32e77a43-299f-4f11-a77f-b1059374328e",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.711Z"
@@ -50526,7 +51384,7 @@
     },
     {
       "eventId": "bfe5b0ba-9942-4094-a4c5-b9dd0a7d5d8b",
-      "signalId": "f4f9cbbe-d18f-4a69-bb42-1d0b5c666eaf",
+      "signalId": "a59bae87-2928-41a6-b83a-f3415a149233",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.721Z"
@@ -50582,16 +51440,16 @@
     },
     {
       "eventId": "cafe41f1-7250-4bb6-a1f3-2a4036020537",
-      "signalId": "c1e70922-9d9f-4460-a832-9d05c71a9660",
+      "signalId": "ba778844-7d14-48dd-8240-ce203964e82a",
       "evidenceRole": "primary",
-      "relevanceScore": 90,
+      "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.705Z"
     },
     {
       "eventId": "cafe41f1-7250-4bb6-a1f3-2a4036020537",
-      "signalId": "cd4edf1d-ab97-4071-8d24-7583bb4b26bc",
+      "signalId": "fd0f9c3e-1656-4382-99cb-fae892b52027",
       "evidenceRole": "primary",
-      "relevanceScore": 100,
+      "relevanceScore": 90,
       "createdAt": "2026-07-14T01:53:12.705Z"
     },
     {
@@ -50659,7 +51517,7 @@
     },
     {
       "eventId": "e1dfcbb1-9dca-4283-a7e0-2f7d2e4c1f32",
-      "signalId": "2345bd57-5ec6-4505-b867-14116fcea21b",
+      "signalId": "b7c6fe0f-8085-47ab-abc0-ae736b44e95f",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.724Z"
@@ -50701,14 +51559,14 @@
     },
     {
       "eventId": "ebcfc520-26e1-45ed-a7a0-a1edb003d663",
-      "signalId": "dfc20a7b-bf24-4517-89ea-430dd368c48d",
+      "signalId": "5f82d04a-a4da-42d1-a0e3-f8a9ca223370",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.723Z"
     },
     {
       "eventId": "ee4f9af7-3aa8-4ac3-a118-5fbf1c5541b2",
-      "signalId": "cd4edf1d-ab97-4071-8d24-7583bb4b26bc",
+      "signalId": "ba778844-7d14-48dd-8240-ce203964e82a",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.722Z"
@@ -50750,7 +51608,7 @@
     },
     {
       "eventId": "f8f03f72-d551-4817-a468-9814584bf360",
-      "signalId": "4c80a0a5-def7-4bbd-a9d3-accea95a90f5",
+      "signalId": "5b37493c-65e3-4836-903f-0de212188e3e",
       "evidenceRole": "primary",
       "relevanceScore": 100,
       "createdAt": "2026-07-14T01:53:12.708Z"
